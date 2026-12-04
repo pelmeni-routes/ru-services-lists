@@ -1,0 +1,52 @@
+# retail: domains of Russian online services.
+# Syntax of v2fly/domain-list-community: domain: = the domain and all its subdomains, full: = this host only.
+# Rows from 2026-11-24: resolved via 77.88.8.8 on that date. Rows added 2026-12-04: company | where the address is
+# (resolved via 77.88.8.8; in-set = covered by data/as.tsv, domain-only = only by domain) | source:
+# v2fly = v2fly/domain-list-community data/<file> @e96d9407, unrkn = UnRKN/ru-blocklist @155441a5,
+# w1zardz = w1zardz/amnezia-vpn-russia-split-tunneling.
+# Sber and its services, Rambler (2026-11-24)
+domain:megamarket.ru
+domain:sbermegamarket.ru
+domain:kuper.ru
+domain:sbermarket.ru
+domain:samokat.ru
+# Marketplaces and retail (2026-11-24)
+domain:wildberries.ru
+domain:wb.ru
+domain:wbbasket.ru  # NS wildberries.ru
+domain:wbstatic.net
+domain:eapteka.ru
+domain:ozon.ru
+domain:ozone.ru
+domain:ozon.com
+domain:ozonusercontent.com  # NS ozon.ru
+domain:avito.ru
+domain:avito.st
+domain:lamoda.ru
+domain:lmcdn.ru  # NS lamoda.ru, EdgeCenter
+domain:magnit.ru
+domain:x5.ru
+domain:5ka.ru
+domain:perekrestok.ru
+domain:vprok.ru
+domain:mvideo.ru
+domain:eldorado.ru
+domain:citilink.ru
+domain:dns-shop.ru
+domain:detmir.ru  # DDoS-Guard
+# Сбер, added 2026-12-04
+domain:sberauto.com  # СберАвто | ip: in-set AS201706 (Servicepipe) | v2fly sber
+# Маркетплейсы и ритейл, added 2026-12-04
+domain:ozoncard.ru  # Ozon | ip: in-set AS44386 | v2fly ozon; unrkn
+domain:wibes.ru  # Wildberries, Wibes | ip: in-set AS57073 | v2fly wildberries
+domain:rwb.ru  # Wildberries (РВБ) | ip: in-set AS57073 | v2fly wildberries
+domain:paywb.ru  # Wildberries, WB Pay | ip: in-set AS57073 | v2fly wildberries
+domain:paywb.com  # Wildberries, WB Pay | ip: in-set AS57073 | v2fly wildberries
+domain:wbpay.ru  # Wildberries, WB Pay | ip: in-set AS57073 | v2fly wildberries
+domain:wbstatic.ru  # Wildberries, статика | ip: in-set AS57073 | v2fly wildberries
+domain:avito.com  # Авито | ip: in-set AS201012 | v2fly avito
+domain:x5id.ru  # X5 ID (вход) | ip: in-set AS44704 | v2fly x5; unrkn
+domain:x5club.ru  # X5 Клуб | ip: in-set AS44704 | v2fly x5; unrkn
+domain:5post.market  # X5, 5Post | ip: in-set AS44704 | v2fly x5
+domain:chizhik.club  # X5, Чижик | ip: in-set AS201706 (Servicepipe) | v2fly x5
+domain:mm.ru  # Магнит Маркет | ip: domain-only Яндекс Облако AS200350 | v2fly magnit

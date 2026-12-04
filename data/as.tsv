@@ -1,0 +1,400 @@
+resource	org	service	category	on	reason	evidence	checked
+AS47541	LLC VK	ВКонтакте: vk.com, api.vk.com, login.vk.com, userapi.com, vkvideo.ru	vk	yes		RIPE DB org ORG-VL47-RIPE; vk.com -> 87.240.129.133	2026-11-24
+AS47542	LLC VK	ВКонтакте, CDN Москва	vk	yes		RIPE DB org ORG-VL47-RIPE	2026-11-24
+AS28709	LLC VK	ВКонтакте, региональный CDN	vk	yes		RIPE DB org ORG-VL47-RIPE	2026-11-24
+AS62243	LLC VK	ВКонтакте, площадка SPBZN	vk	yes		RIPE DB org ORG-VL47-RIPE	2026-11-24
+AS207581	LLC VK	ВКонтакте, площадка SPBKM	vk	yes		RIPE DB org ORG-VL47-RIPE	2026-11-24
+AS47764	LLC VK	Mail.ru, OK, MAX, Дзен, mycdn.me, VK Cloud (сети VK Cloud вычитаются строками on=minus)	vk	yes		RIPE DB org ORG-LLCn4-RIPE	2026-11-24
+AS60863	LLC VK	VK: VK-AS	vk	yes		RIPE DB org ORG-LLCn4-RIPE	2026-11-24
+AS207970	LLC VK	VK: mailru-as	vk	yes		RIPE DB org ORG-LLCn4-RIPE	2026-11-24
+AS213235	LLC VK	VK: mailru-as	vk	yes		RIPE DB org ORG-LLCn4-RIPE	2026-11-24
+AS211963	LLC VK	VK: MAILRU-IS	vk	yes		RIPE DB org ORG-LLCn4-RIPE	2026-11-24
+AS49797	LLC VK	VK: NESSLY	vk	yes		RIPE DB org ORG-LLCn4-RIPE	2026-11-24
+AS57973	LLC VK	VK: облачный гейминг VK Play	vk	yes		RIPE DB org ORG-LLCn4-RIPE	2026-11-24
+AS199295	LLC VK	VK: Locust	vk	yes		RIPE DB org ORG-LLCn4-RIPE	2026-11-24
+5.188.140.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+37.139.32.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+37.139.40.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+79.137.174.0/23	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+83.166.232.0/21	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+83.166.248.0/21	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+83.217.216.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+84.23.52.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+85.192.32.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+87.239.104.0/21	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+89.208.84.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+89.208.196.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+89.208.208.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+89.208.216.0/21	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+89.208.228.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+90.156.148.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+90.156.212.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+90.156.216.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+94.139.244.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+95.163.180.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+95.163.208.0/21	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+95.163.248.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+109.120.180.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+109.120.188.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+138.16.192.0/20	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+138.16.240.0/20	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+146.185.208.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+146.185.240.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+160.5.208.0/20	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+161.104.104.0/21	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+168.113.128.0/20	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+185.86.144.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+185.130.112.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+185.241.192.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+213.219.212.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+217.16.16.0/20	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname VKCS, descr VK Cloud Solutions | VK Hosting	2026-11-24
+212.111.84.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname KZ-VKTECH-19990209, descr VK Cloud Solutions | VK Hosting	2026-11-24
+212.233.72.0/21	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname KZ-VKTECH-20000828, descr VK Cloud Solutions | VK Hosting	2026-11-24
+212.233.88.0/21	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname KZ-VKTECH-20000828, descr VK Cloud Solutions | VK Hosting	2026-11-24
+212.233.96.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname KZ-VKTECH-20000828, descr VK Cloud Solutions | VK Hosting	2026-11-24
+212.233.120.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname KZ-VKTECH-20000828, descr VK Cloud Solutions | VK Hosting	2026-11-24
+91.219.224.0/22	LLC VK (AS47764)	VK Cloud: публичное облако, вычитается из набора	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname KZ-VKTECH-20101026, descr VK Cloud Solutions | VK Hosting	2026-11-24
+AS13238	YANDEX LLC	Яндекс: поиск, Кинопоиск, Маркет, Еда, Лавка, Такси, Музыка, yastatic.net, Object Storage	yandex	yes		RIPE DB org ORG-YA1-RIPE; ya.ru, kinopoisk.ru, market.yandex.ru, eda.yandex.ru -> AS13238	2026-11-24
+AS215109	YANDEX LLC	Яндекс, YANDEX-COM	yandex	yes		RIPE DB org ORG-YA1-RIPE	2026-11-24
+AS44534	YANDEX LLC	Яндекс, офисы	yandex	yes		RIPE DB org ORG-YA1-RIPE	2026-11-24
+AS200350	Yandex.Cloud LLC	Яндекс Облако (в нём bank.yandex.ru, auto.ru, cian.ru)	cloud	no	публичное облако	RIPE DB org ORG-YL62-RIPE; bank.yandex.ru, auto.ru -> AS200350	2026-11-24
+AS210656	Yandex.Cloud LLC	Яндекс Облако, bare metal	cloud	no	публичное облако	RIPE DB org ORG-YL62-RIPE	2026-11-24
+AS215013	Yandex.Cloud LLC	Яндекс Облако, CDN	cloud	no	публичное облако	RIPE DB org ORG-YL62-RIPE	2026-11-24
+AS35237	Sberbank of Russia PJSC	Сбер, online.sberbank.ru, sber.ru, id.sber.ru	bank	yes		RIPE DB org ORG-SORP1-RIPE; online.sberbank.ru -> AS35237	2026-11-24
+AS47457	Sberbank of Russia PJSC	Сбер	bank	yes		RIPE DB org ORG-SORP1-RIPE; online.sberbank.ru -> AS35237	2026-11-24
+AS205161	Sberbank of Russia PJSC	Сбер, СПб	bank	yes		RIPE DB org ORG-SORP1-RIPE; online.sberbank.ru -> AS35237	2026-11-24
+AS43396	Sberbank of Russia PJSC	Сбер, Новосибирск	bank	yes		RIPE DB org ORG-SORP1-RIPE; online.sberbank.ru -> AS35237	2026-11-24
+AS44408	Sberbank of Russia PJSC	Сбер, Самара	bank	yes		RIPE DB org ORG-SORP1-RIPE; online.sberbank.ru -> AS35237	2026-11-24
+AS45000	Sberbank of Russia PJSC	Сбер, Екатеринбург	bank	yes		RIPE DB org ORG-SORP1-RIPE; online.sberbank.ru -> AS35237	2026-11-24
+AS48826	Sberbank of Russia PJSC	Сбер, WESTURALSBANK	bank	yes		RIPE DB org ORG-SORP1-RIPE; online.sberbank.ru -> AS35237	2026-11-24
+AS33844	Sberbank of Russia PJSC	Сбер, Sber CIB	bank	yes		RIPE DB org ORG-SORP1-RIPE; online.sberbank.ru -> AS35237	2026-11-24
+AS58112	Sberbank of Russia PJSC	Сбер, VDI	bank	yes		RIPE DB org ORG-SORP1-RIPE; online.sberbank.ru -> AS35237	2026-11-24
+AS60122	Sberbank of Russia PJSC	Сбер, VDI	bank	yes		RIPE DB org ORG-SORP1-RIPE; online.sberbank.ru -> AS35237	2026-11-24
+AS206673	Sberbank-Telecom LLC	Сбер, Сбербанк-Телеком	bank	yes		RIPE DB org ORG-SL622-RIPE; searchcomplete Sber	2026-11-24
+AS43399	"TBANK" JSC	Т-Банк, tbank.ru, id.tbank.ru, journal.tinkoff.ru	bank	yes		RIPE DB org ORG-TBJ1-RIPE; tbank.ru, rosbank.ru -> AS43399	2026-11-24
+AS205638	"TBANK" JSC	Т-Банк, TM-AS-MSK	bank	yes		RIPE DB org ORG-TBJ1-RIPE; tbank.ru, rosbank.ru -> AS43399	2026-11-24
+AS28712	"TBANK" JSC	Т-Банк, T-Media	bank	yes		RIPE DB org ORG-TBJ1-RIPE; tbank.ru, rosbank.ru -> AS43399	2026-11-24
+AS12686	"TBANK" JSC	Т-Банк, Росбанк	bank	yes		RIPE DB org ORG-TBJ1-RIPE; tbank.ru, rosbank.ru -> AS43399	2026-11-24
+AS34147	"TBANK" JSC	Т-Банк, Росбанк, exRFB	bank	yes		RIPE DB org ORG-TBJ1-RIPE; tbank.ru, rosbank.ru -> AS43399	2026-11-24
+AS24823	VTB Bank PJSC	ВТБ, Почта Банк, vtb.ru, online.vtb.ru, pochtabank.ru	bank	yes		RIPE DB org ORG-GA18-RIPE; vtb.ru, pochtabank.ru -> AS24823	2026-11-24
+AS41551	VTB Bank PJSC	ВТБ, Почта Банк	bank	yes		RIPE DB org ORG-GA18-RIPE; vtb.ru, pochtabank.ru -> AS24823	2026-11-24
+AS45003	VTB Bank PJSC	ВТБ, Почта Банк, Уфа	bank	yes		RIPE DB org ORG-GA18-RIPE; vtb.ru, pochtabank.ru -> AS24823	2026-11-24
+AS60702	VTB Bank PJSC	ВТБ, Почта Банк	bank	yes		RIPE DB org ORG-GA18-RIPE; vtb.ru, pochtabank.ru -> AS24823	2026-11-24
+AS34662	VTB Bank PJSC	ВТБ, Почта Банк, MMBANK	bank	yes		RIPE DB org ORG-GA18-RIPE; vtb.ru, pochtabank.ru -> AS24823	2026-11-24
+AS41226	VTB Bank PJSC	ВТБ, Почта Банк, SUPERBANK	bank	yes		RIPE DB org ORG-GA18-RIPE; vtb.ru, pochtabank.ru -> AS24823	2026-11-24
+AS41430	VTB Bank PJSC	ВТБ, Почта Банк, РНКБ	bank	yes		RIPE DB org ORG-GA18-RIPE; vtb.ru, pochtabank.ru -> AS24823	2026-11-24
+AS216062	VTB Bank PJSC	ВТБ, Почта Банк, РНКБ	bank	yes		RIPE DB org ORG-GA18-RIPE; vtb.ru, pochtabank.ru -> AS24823	2026-11-24
+AS51418	VTB Bank PJSC	ВТБ, Почта Банк, Krayinvestbank	bank	yes		RIPE DB org ORG-GA18-RIPE; vtb.ru, pochtabank.ru -> AS24823	2026-11-24
+AS15632	JSC "Alfa-Bank"	Альфа-Банк, alfabank.ru, web.alfabank.ru	bank	yes		RIPE DB org ORG-AMR1-RIPE; alfabank.ru -> AS15632	2026-11-24
+AS35013	JSC "Alfa-Bank"	Альфа-Банк	bank	yes		RIPE DB org ORG-AMR1-RIPE; alfabank.ru -> AS15632	2026-11-24
+AS59840	JSC "Alfa-Bank"	Альфа-Банк, Baltbank	bank	yes		RIPE DB org ORG-AMR1-RIPE; alfabank.ru -> AS15632	2026-11-24
+AS208811	JSC "ALFA-BANK"	Альфа-Банк, площадка Алтуфьево	bank	yes		RIPE DB org ORG-AB250-RIPE; searchcomplete Alfa	2026-11-24
+AS35022	Gazprombank JSC	Газпромбанк (сайт за Kaspersky DDoS, AS209030)	bank	yes		RIPE DB org searchcomplete Gazprombank	2026-11-24
+AS51536	Gazprombank JSC	Газпромбанк (сайт за Kaspersky DDoS, AS209030), Красноярск	bank	yes		RIPE DB org searchcomplete Gazprombank	2026-11-24
+AS31174	AO Raiffeisenbank	Райффайзенбанк, raiffeisen.ru, online.raiffeisen.ru	bank	yes		RIPE DB org ORG-ZR6-RIPE	2026-11-24
+AS41615	Russian Agricultural Bank	Россельхозбанк, rshb.ru	bank	yes		RIPE DB org ORG-ROSB1-RIPE	2026-11-24
+AS51136	PJSC Sovkombank	Совкомбанк (сайты за Qrator, AS51115), бывш. Хоум Банк	bank	yes		RIPE DB org searchcomplete HCFB (holder PJSC Sovkombank)	2026-11-24
+AS202273	Credit bank of Moscow PJSC	МКБ, mkb.ru	bank	yes		RIPE DB org ORG-CBOM1-RIPE	2026-11-24
+AS50464	Credit bank of Moscow PJSC	МКБ	bank	yes		RIPE DB org ORG-CBOM1-RIPE	2026-11-24
+AS42231	PJSC Promsvyazbank	ПСБ, psbank.ru	bank	yes		RIPE DB org ORG-PSB3-RIPE	2026-11-24
+AS42554	PJSC Promsvyazbank	ПСБ	bank	yes		RIPE DB org ORG-PSB3-RIPE	2026-11-24
+AS197340	PJSC Promsvyazbank	ПСБ, MINB	bank	yes		RIPE DB org ORG-PSB3-RIPE	2026-11-24
+AS42758	PJSC Promsvyazbank	ПСБ, Pervobank	bank	yes		RIPE DB org ORG-PSB3-RIPE	2026-11-24
+AS43095	PJSC Promsvyazbank	ПСБ, Roscosmosbank	bank	yes		RIPE DB org ORG-PSB3-RIPE	2026-11-24
+AS50853	PJSC Promsvyazbank	ПСБ, SMP Bank	bank	yes		RIPE DB org ORG-PSB3-RIPE	2026-11-24
+AS57482	PJSC Promsvyazbank	ПСБ, SMP	bank	yes		RIPE DB org ORG-PSB3-RIPE	2026-11-24
+AS20872	PJSC "BANK URALSIB"	Уралсиб (сайт за StormWall, AS43298)	bank	yes		RIPE DB org ORG-OA372-RIPE	2026-11-24
+AS198609	PJSC "BANK URALSIB"	Уралсиб (сайт за StormWall, AS43298), BFA	bank	yes		RIPE DB org ORG-OA372-RIPE	2026-11-24
+AS21252	PJSC "BANK URALSIB"	Уралсиб (сайт за StormWall, AS43298), Nikoil	bank	yes		RIPE DB org ORG-OA372-RIPE	2026-11-24
+AS24913	Bank Saint Petersburg PJSC	Банк Санкт-Петербург, bspb.ru	bank	yes		RIPE DB org ORG-BSPO1-RIPE	2026-11-24
+AS39254	Bank Saint Petersburg PJSC	Банк Санкт-Петербург, ICBE	bank	yes		RIPE DB org ORG-BSPO1-RIPE	2026-11-24
+AS201757	Ak Bars Bank	Ак Барс Банк, akbars.ru	bank	yes		RIPE DB org ORG-ABBJ1-RIPE	2026-11-24
+AS39688	JSC "OTP BANK"	ОТП Банк (сайт за Servicepipe)	bank	yes		RIPE DB org searchcomplete OTPBANK	2026-11-24
+AS35102	Russian Standard Bank	Банк Русский Стандарт (сайт за StormWall)	bank	yes		RIPE DB org searchcomplete RSB	2026-11-24
+AS51771	PJSC "MTS Bank"	МТС Банк (сайт за BiZone, AS207104)	bank	yes		RIPE DB org ORG-MTSB1-RIPE	2026-11-24
+AS58100	PJSC "MTS Bank"	МТС Банк (сайт за BiZone, AS207104), Dalcombank	bank	yes		RIPE DB org ORG-MTSB1-RIPE	2026-11-24
+AS60343	Bank DOM.RF	Банк ДОМ.РФ, bankdomrf.ru	bank	yes		RIPE DB org ORG-ROSC2-RIPE	2026-11-24
+AS207986	LLC OZON BANK	Ozon Банк, finance.ozon.ru	bank	yes		RIPE DB org ORG-LEB1-RIPE	2026-11-24
+AS43247	"YooMoney" NBCO LLC	ЮMoney, yoomoney.ru	bank	yes		RIPE DB org ORG-PYL1-RIPE	2026-11-24
+AS21292	National system of payment cards	НСПК: Мир, СБП (nspk.ru за Servicepipe)	bank	yes		RIPE DB org searchcomplete NSPK	2026-11-24
+AS50339	National system of payment cards	НСПК: Мир, СБП (nspk.ru за Servicepipe)	bank	yes		RIPE DB org searchcomplete NSPK	2026-11-24
+AS41185	National system of payment cards	НСПК: Мир, СБП (nspk.ru за Servicepipe), EC	bank	yes		RIPE DB org searchcomplete NSPK	2026-11-24
+AS41187	National system of payment cards	НСПК: Мир, СБП (nspk.ru за Servicepipe), СБП	bank	yes		RIPE DB org searchcomplete NSPK	2026-11-24
+AS57570	QIWI JSC	QIWI, qiwi.com	bank	yes		RIPE DB org ORG-OJ2-RIPE	2026-11-24
+AS43973	QIWI JSC	QIWI, OSMP	bank	yes		RIPE DB org ORG-OJ2-RIPE	2026-11-24
+AS49644	QIWI JSC	QIWI, Rapida	bank	yes		RIPE DB org ORG-OJ2-RIPE	2026-11-24
+AS49729	CB "Modulbank"	Модульбанк	bank	yes		RIPE DB org searchcomplete Modulbank	2026-11-24
+AS57073	LLC Wildberries	Wildberries, WB Банк, wildberries.ru, wb.ru, wb-bank.ru	retail	yes		RIPE DB org ORG-LW30-RIPE; wildberries.ru -> AS57073	2026-11-24
+AS201512	LLC Wildberries	Wildberries, WB Банк, CDN	retail	yes		RIPE DB org ORG-LW30-RIPE; wildberries.ru -> AS57073	2026-11-24
+AS49053	LLC Wildberries	Wildberries, WB Банк, WB-TECH	retail	yes		RIPE DB org ORG-LW30-RIPE; wildberries.ru -> AS57073	2026-11-24
+AS213105	LLC Wildberries	Wildberries, WB Банк, eApteka	retail	yes		RIPE DB org ORG-LW30-RIPE; wildberries.ru -> AS57073	2026-11-24
+AS201513	LLC Wildberries	Wildberries, WB Банк, KZ	retail	yes		RIPE DB org ORG-LW30-RIPE; wildberries.ru -> AS57073	2026-11-24
+AS211517	LLC Wildberries	Wildberries, WB Банк, GE	retail	yes		RIPE DB org ORG-LW30-RIPE; wildberries.ru -> AS57073	2026-11-24
+AS215070	LLC Wildberries	Wildberries, WB Банк, BY	retail	yes		RIPE DB org ORG-LW30-RIPE; wildberries.ru -> AS57073	2026-11-24
+AS44386	LLC Internet Solutions	Ozon, ozon.ru, api.ozon.ru, seller.ozon.ru	retail	yes		RIPE DB org ORG-LIS21-RIPE	2026-11-24
+AS201012	KEH eCommerce LLC	Авито, avito.ru, m.avito.ru	retail	yes		RIPE DB org ORG-KEL1-RIPE	2026-11-24
+AS44704	X5	X5: Пятёрочка, Перекрёсток (сайты за Servicepipe), x5.ru	retail	yes		RIPE DB org ORG-PL481-RIPE, ORG-XCCL1-RIPE	2026-11-24
+AS198027	X5	X5: Пятёрочка, Перекрёсток (сайты за Servicepipe), X5 Corporate Center	retail	yes		RIPE DB org ORG-PL481-RIPE, ORG-XCCL1-RIPE	2026-11-24
+AS215810	X5	X5: Пятёрочка, Перекрёсток (сайты за Servicepipe), X5 Corporate Center	retail	yes		RIPE DB org ORG-PL481-RIPE, ORG-XCCL1-RIPE	2026-11-24
+AS57319	JSC "Tander"	Магнит (magnit.ru за Servicepipe)	retail	yes		RIPE DB org ORG-JA616-RIPE	2026-11-24
+AS60691	JSC "Tander"	Магнит (magnit.ru за Servicepipe)	retail	yes		RIPE DB org ORG-JA616-RIPE	2026-11-24
+AS57906	Kupishoes LLC	Lamoda (lamoda.ru за Servicepipe)	retail	yes		RIPE DB org ORG-KL170-RIPE	2026-11-24
+AS196747	PJSC Rostelecom	Электронное правительство, digital.gov.ru	gov	yes		searchcomplete; digital.gov.ru -> AS196747	2026-11-24
+213.59.252.0/22	PJSC Rostelecom (AS12389)	Госуслуги, ЕСИА: gosuslugi.ru, esia.gosuslugi.ru, lk.gosuslugi.ru	gov	yes		RIPEstat network-info: gosuslugi.ru -> 213.59.253.7, gosuslugi.ru -> 213.59.254.7; отдельно анонсируемый /22	2026-11-24
+212.164.136.0/21	PJSC Rostelecom (AS12389)	Почта России, РЖД: pochta.ru, rzd.ru, ticket.rzd.ru	gov	yes		RIPEstat network-info: pochta.ru -> 212.164.140.129, rzd.ru -> 212.164.138.120; анонсируемый /21, inetnum Soc_Telco	2026-11-24
+213.24.64.0/24	PJSC Rostelecom (AS12389)	ФНС Мой налог: lknpd.nalog.ru	gov	yes		RIPEstat network-info: lknpd.nalog.ru -> 213.24.64.181; анонсируемый /24	2026-11-24
+AS8901	GKU "Mosgortelecom"	Мэрия Москвы: mos.ru, login.mos.ru	gov	yes		RIPE DB org ORG-MMO1-RIPE; mos.ru -> AS8901	2026-11-24
+AS199922	Pension and Social Insurance Fund	Социальный фонд, sfr.gov.ru	gov	yes		RIPE DB org ORG-PFR1-RIPE	2026-11-24
+AS34851	Pension and Social Insurance Fund	Социальный фонд	gov	yes		RIPE DB org ORG-PFR1-RIPE	2026-11-24
+AS212575	InfoTeCS Internet Trust JSC	Госключ: goskey.ru	gov	yes		RIPE DB org ORG-IITJ1-RIPE; goskey.ru -> AS212575	2026-11-24
+178.177.13.0/24	оператор связи	МегаФон, ЛК: lk.megafon.ru	app	yes		резолв 24.11, /24 по адресу (не анонсируется отдельно): lk.megafon.ru -> 178.177.13.147	2026-11-24
+188.162.60.0/24	оператор связи	МегаФон, ЛК: lk.megafon.ru	app	yes		резолв 24.11, /24 по адресу (не анонсируется отдельно): lk.megafon.ru -> 188.162.60.211	2026-11-24
+217.118.87.0/24	оператор связи	Билайн, ЛК: my.beeline.ru	app	yes		резолв 24.11, /24 по адресу (не анонсируется отдельно): my.beeline.ru -> 217.118.87.127, inetnum BEEOFFICE	2026-11-24
+213.59.197.0/24	оператор связи	Ростелеком, ЛК: lk.rt.ru	app	yes		резолв 24.11, /24 по адресу (не анонсируется отдельно): lk.rt.ru -> 213.59.197.7	2026-11-24
+95.167.23.0/24	оператор связи	Ростелеком, ЛК: lk.rt.ru	app	yes		резолв 24.11, /24 по адресу (не анонсируется отдельно): lk.rt.ru -> 95.167.23.7	2026-11-24
+AS21231	PJSC Aeroflot	Аэрофлот (aeroflot.ru за NGENIX)	app	yes		RIPE DB org ORG-AA48-RIPE	2026-11-24
+AS197482	DoubleGIS LLC	2ГИС, 2gis.ru, catalog.api.2gis.ru	app	yes		RIPE DB org ORG-DGIS1-RIPE	2026-11-24
+AS57629	LLC IVI.RU	ivi, ivi.ru	app	yes		RIPE DB org ORG-LI90-RIPE	2026-11-24
+AS211609	OKKO LLC	Okko (okko.tv за Servicepipe)	app	yes		RIPE DB org ORG-OL219-RIPE	2026-11-24
+AS60283	Start.Ru LLC	Start, start.ru	app	yes		RIPE DB org ORG-SL974-RIPE	2026-11-24
+AS204424	Start.Ru LLC	Start	app	yes		RIPE DB org ORG-SL974-RIPE	2026-11-24
+AS213075	Start.Ru LLC	Start	app	yes		RIPE DB org ORG-SL974-RIPE	2026-11-24
+AS57649	JSC "GAZPROM-MEDIA-HOLDING"	Газпром-Медиа: Rutube, Premier	app	yes		RIPE DB org ORG-GA671-RIPE	2026-11-24
+AS207353	Ruform LLC	Rutube, статика, static.rutube.ru, pic.rutube.ru	app	yes		RIPE DB org ORG-RL448-RIPE	2026-11-24
+AS47724	LLC HeadHunter	HeadHunter, hh.ru, api.hh.ru	app	yes		RIPE DB org ORG-LLCH3-RIPE	2026-11-24
+AS59601	LLC HeadHunter	HeadHunter, офис	app	yes		RIPE DB org ORG-LLCH3-RIPE	2026-11-24
+AS41983	Kaspersky Lab	Kaspersky	app	yes		RIPE DB org ORG-KLSG1-RIPE	2026-11-24
+AS200107	Kaspersky Lab Switzerland GmbH	Kaspersky: kaspersky.com	app	yes		RIPE DB org ORG-KLSG1-RIPE; kaspersky.com -> AS200107	2026-11-24
+AS24638	Rambler Internet Holding LLC	Рамблер	app	yes		RIPE DB org ORG-RT4-RIPE	2026-11-24
+AS42481	Rambler Internet Holding LLC	Рамблер, Begun	app	yes		RIPE DB org ORG-RT4-RIPE	2026-11-24
+AS44696	Rambler Internet Holding LLC	Рамблер, SUP	app	yes		RIPE DB org ORG-RT4-RIPE	2026-11-24
+AS57306	Rambler Internet Holding LLC	Рамблер, WebPrime	app	yes		RIPE DB org ORG-RT4-RIPE	2026-11-24
+AS201706	SERVICEPIPE LLC	Servicepipe: nspk.ru, sbp, otpbank.ru, lamoda.ru, magnit.ru, 5ka.ru, perekrestok.ru, samokat.ru, kuper.ru, megamarket.ru, okko.tv, rutube.ru, zvuk.com	shield	yes		ORG-SL617-RIPE; 5ka.ru -> AS201706	2026-11-24
+AS51115	HLL LLC (Qrator)	Qrator: sovcombank.ru, open.ru, homebank.ru, mts.ru, lk.mts.ru, kion.ru, t-j.ru, rutube.ru, citilink.ru, dns-shop.ru	shield	yes		ORG-LA267-RIPE; sovcombank.ru -> AS51115	2026-11-24
+AS197068	HLL LLC (Qrator)	Qrator, CURATOR	shield	yes		ORG-LA267-RIPE	2026-11-24
+AS219306	HLL LLC (Qrator)	Qrator, CURATOR-CDN	shield	yes		ORG-LA267-RIPE	2026-11-24
+AS43298	Storm Networks LLC	StormWall: cloud.ru, uralsib.ru, rsb.ru, mvideo.ru, eldorado.ru	shield	yes		ORG-LSN4-RIPE; uralsib.ru -> AS43298	2026-11-24
+AS209030	AO Kaspersky Lab	Kaspersky DDoS Protection: gazprombank.ru, emias.info, kaspersky.ru	shield	yes		ORG-KL28-RIPE; gazprombank.ru -> AS209030	2026-11-24
+AS207104	BiZone LLC	BiZone: mtsbank.ru	shield	yes		ORG-IZL1-RIPE; mtsbank.ru -> AS207104	2026-11-24
+AS34879	OOO Sovremennye setevye tekhnologii (NGENIX)	NGENIX: nalog.gov.ru, gu-st.ru (статика Госуслуг), aeroflot.ru, wink.ru, t2.ru, sbermarket.ru	shield	yes		ORG-CCT1-RIPE, inetnum NGENIX-BEELINE-MSK-NET; nalog.gov.ru -> AS34879	2026-11-24
+AS204878	NGENIX	NGENIX, CCT-M9P1	shield	yes		ORG-CCT1-RIPE	2026-11-24
+AS205312	NGENIX	NGENIX, CCT-KRD	shield	yes		ORG-CCT1-RIPE	2026-11-24
+AS210756	EdgeCenter LLC	CDN EdgeCenter: sberdevices.ru, salute.ru; общий CDN, клиенты не только российские	shield	no	общий CDN, клиенты не только российские; сервисы набора — доменами	RIPE DB org ORG-GRL12-RIPE; salute.ru -> AS210756	2026-11-24
+AS57724	DDOS-GUARD LTD	DDoS-Guard: cbr.ru, detmir.ru; за ним в том числе сторонние сайты	shield	no	общая защита от DDoS со сторонними клиентами	RIPE DB org ORG-DL236-RIPE; cbr.ru -> AS57724	2026-11-24
+AS208677	Cloud Technologies LLC (Cloud.ru)	Cloud.ru (бывш. СберКлауд): s3.cloud.ru	cloud	no	публичное облако	RIPE DB org ORG-CTL61-RIPE; s3.cloud.ru -> AS208677	2026-11-24
+AS49505	JSC Selectel	Selectel	cloud	no	публичное облако	RIPE DB org ORG-SL223-RIPE	2026-11-24
+AS50340	JSC Selectel	Selectel, selectel.ru	cloud	no	публичное облако	RIPE DB org ORG-SL223-RIPE	2026-11-24
+AS61976	JSC Selectel	Selectel, Новосибирск	cloud	no	публичное облако	RIPE DB org ORG-SL223-RIPE	2026-11-24
+AS50149	JSC Selectel	Selectel, Servercore	cloud	no	публичное облако	RIPE DB org ORG-SL223-RIPE	2026-11-24
+AS60084	JSC Selectel	Selectel, Zippy	cloud	no	публичное облако	RIPE DB org ORG-SL223-RIPE	2026-11-24
+AS60490	MTS PJSC	MTS Cloud	cloud	no	публичное облако	searchcomplete MTS	2026-11-24
+AS44677	MTS PJSC	MTS Cloud, NGCLOUD	cloud	no	публичное облако	searchcomplete MTS	2026-11-24
+92.38.217.0/24	third-party	BLINK-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname BLINK-NET	2026-11-24
+37.139.44.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.0.0/21	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.40.0/21	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.40.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.42.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.48.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.64.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.72.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.76.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.81.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.82.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.84.0/23	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.84.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.85.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.88.0/21	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.88.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.92.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.99.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.100.0/23	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.112.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.128.0/20	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.139.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.144.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.147.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.176.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.184.0/21	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.184.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.188.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.192.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.212.0/23	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.215.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.231.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.234.0/23	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.236.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.236.0/23	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.238.0/23	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.240.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.242.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.244.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.246.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.248.0/23	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.248.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.249.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.250.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.251.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.142.252.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.143.41.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.143.42.0/23	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.143.44.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.143.48.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.143.52.0/23	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.143.54.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.143.160.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.143.176.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.143.184.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.143.190.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.143.203.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.143.204.0/22	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+85.143.252.0/23	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+89.223.17.0/24	third-party	COMFORTEL-NET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname COMFORTEL-NET	2026-11-24
+79.137.142.0/24	third-party	DINET-NESSLY-ARENDA-2 (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET-NESSLY-ARENDA-2	2026-11-24
+78.156.224.0/21	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+78.156.232.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+78.156.233.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+78.156.234.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+78.156.235.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+78.156.236.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+78.156.237.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+78.156.238.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+78.156.239.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+78.156.240.0/20	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.1.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.6.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.7.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.8.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.9.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.36.96/27	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.37.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.43.16/28	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.43.32/27	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.43.64/26	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.43.128/25	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.44.0/23	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.46.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.47.0/25	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.47.128/26	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.51.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.53.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+85.192.54.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.8.0/23	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.11.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.12.0/23	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.14.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.16.0/22	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.21.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.23.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.28.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.29.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.75.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.82.0/25	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.82.128/26	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.82.192/27	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.82.224/28	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.162.0/23	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.164.0/23	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.168.0/22	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.184.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+89.208.192.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.0.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.70.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.128.0/23	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.130.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.132.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.133.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.134.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.136.0/22	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.140.0/23	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.142.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.154.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.155.0/26	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.155.72/29	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.155.80/28	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.155.96/27	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.155.128/25	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+95.163.156.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.219.200.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.219.206.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.219.207.0/28	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.219.207.16/28	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.219.207.32/27	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.219.207.64/27	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.219.207.112/28	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.219.207.128/28	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.219.207.144/28	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.219.207.160/27	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.219.207.192/26	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.219.248.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.219.249.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.219.250.0/23	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.0.0/23	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.2.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.3.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.4.64/26	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.5.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.6.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.8.192/27	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.8.224/27	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.10.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.12.0/28	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.12.16/28	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.12.48/28	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.12.64/26	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.15.0/24	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.16.0/23	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.18.0/23	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.23.0/25	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.23.128/28	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.23.144/28	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.23.160/28	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.23.176/28	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.23.192/26	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+213.248.25.0/25	third-party	DINET (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname DINET	2026-11-24
+5.61.239.0/27	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+5.61.239.40/29	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+5.61.239.48/28	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+5.61.239.64/26	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+5.61.239.128/25	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+79.137.139.0/25	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+79.137.139.128/25	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+79.137.157.0/25	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+79.137.157.128/25	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+79.137.164.0/25	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+79.137.164.128/25	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+79.137.180.0/25	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+79.137.180.128/25	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+79.137.183.0/24	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+95.163.252.0/23	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+95.213.26.0/24	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+95.213.28.0/24	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+95.213.30.0/24	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+95.213.33.0/24	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+195.211.23.0/24	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+2a00:114f::/32	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+2a00:a300:1::/48	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+2a00:a300:2::/48	third-party	M100-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname M100-COLO	2026-11-24
+5.61.239.32/29	third-party	MYCOM-COLO (colocation, rental)	cloud	minus	публичное облако: сторонние клиенты	RIPE DB inetnum netname MYCOM-COLO	2026-11-24
+AS208398	Edge Technology Plus d.o.o. Beograd (TELETECH), связана с Яндексом	Яндекс: вторая AS, анонсирует сети Яндекса вместе с AS13238 и бывшие сети Yandex Inc (поисковый робот)	yandex	yes		RIPE DB org ORG-TDB4-RIPE (RS); RPKI: ROA сетей Яндекса (org ORG-YA1-RIPE) разрешают origin и AS13238, и AS208398 (RIPEstat rpki-validation 2026-12-04); PTR spider-*.yandex.com; RIPEstat 2026-12-04: 54 префикса, 47 уже в AS13238/AS44534	2026-12-04
+AS202611	YCTL Yandex.Telecom LLC	Яндекс Облако: сети RU-YANDEXCLOUD-20120621, RU-YACLOUD-20130808, RU-YACLOUD-20170602	cloud	no	публичное облако	RIPE DB org ORG-YCTL2-RIPE, mnt-by ru-yacloud-1-mnt; inetnum org ORG-YL62-RIPE (Yandex.Cloud LLC)	2026-12-04
+AS60967	National system of payment cards JSC (NSPK)	НСПК: Mir Accept (3-D Secure Мир)	bank	yes		RIPE DB org ORG-NSOP1-RIPE, inetnum netname RU-NSPK-MIRACCEPT; RIPEstat 2026-12-04: 1 префикс	2026-12-04
+AS42974	JSC Sberbank-AST	Сбербанк-АСТ: электронная площадка госзакупок, sberbank-ast.ru	bank	yes		RIPE DB org ORG-SL256-RIPE, inetnum netname NET-SBERBANK-AST; sberbank-ast.ru -> AS42974 (Яндекс DNS, 2026-12-04)	2026-12-04
+AS197258	PJSC Sovkombank	Совкомбанк, вторая AS (SCB-NET)	bank	yes		RIPE DB org ORG-LI20-RIPE, inetnum SCB-NET, SCB2-NET, SCB4-NET; RIPEstat 2026-12-04: 3 префикса	2026-12-04
+AS39267	Credit Bank of Moscow PJSC	МКБ, бывш. банк Кольцо Урала (KOLTSOURALA-AS)	bank	yes		RIPE DB org ORG-CBOM3-RIPE, inetnum KOLTSOURALA-NET, uralring (Bank Ring of Ural); RIPEstat 2026-12-04: 2 префикса	2026-12-04
+AS41718	Vitrina TV LLC	Витрина ТВ: плеер федеральных телеканалов, player.mediavitrina.ru	app	yes		RIPE DB org ORG-VTL30-RIPE, inetnum RU-VITRINATV-*; player.mediavitrina.ru -> AS41718 (Яндекс DNS, 2026-12-04)	2026-12-04
+AS8291	The Federal Guard Service of the Russian Federation (RSNET)	RSNET: kremlin.ru, government.ru, duma.gov.ru, council.gov.ru	gov	yes		RIPE DB org ORG-TFGS1-RIPE, descr Russian State Internet Network; kremlin.ru, government.ru -> AS8291 (Яндекс DNS, 2026-12-04)	2026-12-04
+AS43797	The Federal Guard Service of the Russian Federation (RSNET2)	RSNET2: pravo.gov.ru, mchs.gov.ru, minjust.gov.ru, vsrf.ru, ksrf.ru, rospatent.gov.ru	gov	yes		RIPE DB org ORG-TFGS1-RIPE, descr RUSSIAN STATE INTERNET NETWORK; pravo.gov.ru, mchs.gov.ru -> AS43797 (Яндекс DNS, 2026-12-04)	2026-12-04
+AS57363	CDNvideo LLC	CDNvideo: cdn.sberbank.ru, qr.nspk.ru и sub.nspk.ru (СБП), static.avito.ru, main-cdn.megamarket.ru, static.okko.tv	shield	no	общий CDN с сотнями клиентов; сервисы набора за ним (qr.nspk.ru, cdn.sberbank.ru) — доменами	RIPE DB org ORG-CL197-RIPE (RU); qr.nspk.ru, cdn.sberbank.ru -> AS57363 через Яндекс DNS, Google DNS и Cloudflare DNS (2026-12-04)	2026-12-04
+AS204720	GLOBAL CLOUD NETWORK LLC (CDNetworks, РФ)	CDN той же группы, что CDNvideo (общий адрес, общий блок 151.236.64.0/18): qr.nspk.ru, cdn.sberbank.ru, tinkoff.ru, t-bank-app.ru, static.avito.ru	shield	no	общий CDN с сотнями клиентов; сервисы набора за ним — доменами	RIPE DB org ORG-QL107-RIPE (RU, адрес как у ORG-CL197-RIPE); w1zardz/amnezia-vpn-russia-split-tunneling data/domain-ips.json 2026-12-04: qr.nspk.ru, tinkoff.ru -> AS204720; своим резолвом не воспроизведено	2026-12-04
+AS201193	Internet Projects JSC (IPRJ)	Sendsay: рассылки email и push для сотен компаний	shield	no	рассылки для сотен компаний, доменов набора за ней нет	RIPE DB org ORG-IPC7-RIPE; PTR *.sndsy.ru; api.sendsay.ru -> AS201193; ни один домен набора сюда не резолвится (Яндекс DNS и карта w1zardz); подпись w1zardz «шлюзы Сбера, Т-Банка» не подтверждена	2026-12-04
+AS212236	Kinescope LLC	Kinescope: видеохостинг онлайн-школ и магазинов	app	no	сторонний видеохостинг, не сервис набора	RIPE DB org ORG-KL315-RIPE; kinescope.io -> AS212236	2026-12-04
+AS202614	Kinescope B.V.	Kinescope, нидерландское юрлицо	app	no	зарубежное юрлицо Kinescope	RIPE DB org ORG-KB149-RIPE, inetnum NL-KINESCOPE-20100625 (NL)	2026-12-04
+AS209671	Qrator Labs CZ s.r.o.	Qrator, зарубежное юрлицо (QRATOR-SW): bitrix24.com, funpay.com	shield	no	зарубежное юрлицо Qrator, доменов набора за ним нет	RIPE DB org ORG-QLCS1-RIPE (CZ)	2026-12-04
+AS211112	Qrator Technologies FZ-LLC	Qrator, юрлицо в ОАЭ	shield	no	зарубежное юрлицо Qrator	RIPE DB org ORG-QTF1-RIPE (AE)	2026-12-04
+AS200449	Qrator Labs CZ s.r.o.	Qrator, зарубежное юрлицо (QRATOR-CZ)	shield	no	зарубежное юрлицо Qrator	RIPE DB org ORG-QLCS1-RIPE (CZ)	2026-12-04
+AS49612	DDOS-GUARD LTD	DDoS-Guard, COGNITIVE-CLOUD-NET	shield	no	общая защита от DDoS со сторонними клиентами	RIPE DB org ORG-DL236-RIPE	2026-12-04
+AS208972	GIBIRNET ILETISIM HIZMETLERI (TR)	турецкий хостинг на сетях Cogent; к Servicepipe отношения не имеет	shield	no	турецкий хостинг, к сервисам набора отношения не имеет	RIPE DB org ORG-GIHS2-RIPE (TR); ROA -> AS208972 на сети ARIN Cogent COGENT-149-86-16; у Servicepipe одна AS201706 (RIPE DB inverse org ORG-SL617-RIPE); подпись w1zardz не подтверждается	2026-12-04
+AS59796	StormWall s.r.o.	StormWall, словацкое юрлицо: forbes.ru	shield	no	зарубежное юрлицо StormWall	RIPE DB org ORG-SS933-RIPE (SK)	2026-12-04
+AS60922	Variti+ LLC	Variti: avito.tech, euroset.ru, tochka.com	shield	no	общая защита от DDoS, сервисов набора за ней нет	RIPE DB org ORG-VL371-RIPE; avito.tech — блог, не приложение	2026-12-04
+AS197309	RS-Media LLC	MyArena: хостинг игровых серверов	cloud	no	хостинг игровых серверов	RIPE DB org ORG-PL119-RIPE; myarena.ru -> AS197309	2026-12-04

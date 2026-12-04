@@ -1,0 +1,36 @@
+match	value	group	policy	enabled	evidence
+domain	max.ru	max	direct+block	yes	v2fly mailru-group «Messenger MAX»
+domain	oneme.ru	max	direct+block	yes	v2fly mailru-group
+full	api.oneme.ru	max	direct+block	yes	api.oneme.ru -> 155.212.204.90 AS47764
+domain	trace-flow.ru	max	direct+block	yes	v2fly mailru-group (@ads); trace-flow.ru -> 155.212.204.16 AS47764
+domain	tamtam.chat	max	direct+block	yes	v2fly mailru-group (предшественник MAX)
+full	ipv4-internet.yandex.net	ru-checker	direct+block	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:53: /api/v0/ip); ipv4-internet.yandex.net -> 5.45.196.64 AS13238
+full	ipv6-internet.yandex.net	ru-checker	direct+block	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:58); AAAA 2a02:6b8::5d7
+full	ip.mail.ru	ru-checker	direct+block	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:68); ip.mail.ru -> 185.16.148.93 AS47764
+domain	2ip.ru	ru-checker	direct+block	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:48); roscomvpn-geosite data/category-ru «Direct for checkers»; UnRKN ru-blocklist; -> 188.40.167.82 Hetzner, только домен
+domain	sypexgeo.net	ru-checker	direct+block	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:63: api.sypexgeo.net/json/); roscomvpn category-ru; -> Selectel/Hetzner, только домен
+full	mc.yandex.ru	ru-tracker	direct+block	yes	Яндекс Метрика
+full	appmetrica.yandex.ru	ru-tracker	direct+block	yes	AppMetrica
+full	appmetrica.yandex.net	ru-tracker	direct+block	yes	AppMetrica
+full	appmetrica.yandex.com	ru-tracker	direct+block	yes	AppMetrica
+full	startup.mobile.yandex.net	ru-tracker	direct+block	yes	стартовый конфиг SDK Яндекса
+domain	webvisor.com	ru-tracker	direct+block	yes	v2fly yandex (report-1.appmetrica.webvisor.com); webvisor.com -> 141.8.134.77, 87.250.251.77 AS13238
+domain	webvisor.org	ru-tracker	direct+block	yes	v2fly yandex; UnRKN ru-blocklist (апекс не резолвится, используются поддомены)
+full	top.mail.ru	ru-tracker	direct+block	yes	Top Mail.Ru
+full	top-fwz1.mail.ru	ru-tracker	direct+block	yes	Top Mail.Ru
+full	tracker.mail.ru	ru-tracker	direct+block	yes	трекер Mail.ru
+domain	mytracker.ru	ru-tracker	direct+block	yes	MyTracker; mytracker.ru -> 95.163.61.65 AS47764
+full	tracker-api.my.com	ru-tracker	direct+block	yes	v2fly mailru-group (MyTracker); -> 90.156.232.26 AS47764
+full	tracker.my.com	ru-tracker	direct+block	yes	v2fly mailru-group (MyTracker); -> 90.156.232.26 AS47764
+domain	mytrk.link	ru-tracker	direct+block	yes	v2fly mailru-group (ссылки MyTracker); -> 90.156.232.26 AS47764
+domain	apptracer.ru	ru-tracker	direct+block	yes	v2fly mailru-group (@telemetry); apptracer.ru -> 217.20.147.7 AS47764
+full	stun.sberbank.ru	ru-stun	direct+block	yes	публичный код определения IP (xtclovver/RKNHardering, assets/stun_targets_ru.json); публично не резолвится с 77.88.8.8 (2026-12-04)
+domain	ipify.org	foreign-checker	direct-only	no	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:90: api.ipify.org); roscomvpn category-ru «Direct for checkers»; Cloudflare AS13335 / AS18450
+domain	ifconfig.me	foreign-checker	direct-only	no	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:73); roscomvpn; Google AS396982
+full	checkip.amazonaws.com	foreign-checker	direct-only	no	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:85); roscomvpn; AWS AS16509 — только full, суффикс amazonaws.com нельзя
+domain	ip.sb	foreign-checker	direct-only	no	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:95,100: api-ipv4.ip.sb, api-ipv6.ip.sb); roscomvpn; Cloudflare
+domain	ipapi.is	foreign-geoip	direct-only	no	публичный код определения IP (xtclovver/RKNHardering, GeoIpChecker.kt:85); roscomvpn category-ru
+domain	iplocate.io	foreign-geoip	direct-only	no	GeoIpChecker.kt:87; roscomvpn category-ru
+domain	ipquery.io	foreign-geoip	direct-only	no	GeoIpChecker.kt:88
+domain	iplookup.it	foreign-geoip	direct-only	no	GeoIpChecker.kt:89
+domain	ipbot.com	foreign-geoip	direct-only	no	GeoIpChecker.kt:90

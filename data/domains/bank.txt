@@ -1,0 +1,76 @@
+# bank: domains of Russian online services.
+# Syntax of v2fly/domain-list-community: domain: = the domain and all its subdomains, full: = this host only.
+# Rows from 2026-11-24: resolved via 77.88.8.8 on that date. Rows added 2026-12-04: company | where the address is
+# (resolved via 77.88.8.8; in-set = covered by data/as.tsv, domain-only = only by domain) | source:
+# v2fly = v2fly/domain-list-community data/<file> @e96d9407, unrkn = UnRKN/ru-blocklist @155441a5,
+# w1zardz = w1zardz/amnezia-vpn-russia-split-tunneling.
+# Sber and its services, Rambler (2026-11-24)
+domain:sber.ru
+domain:sberbank.ru
+domain:sberbank.com
+domain:sbrf.ru
+domain:domclick.ru
+# T-Bank (2026-11-24)
+domain:tbank.ru
+domain:tinkoff.ru
+domain:tcsbank.ru
+domain:tbank-online.com
+domain:t-j.ru
+domain:cdn-tinkoff.ru  # own NS, EdgeCenter
+domain:rosbank.ru
+# VTB (2026-11-24)
+domain:vtb.ru
+domain:vtb24.ru
+domain:vtb.com
+domain:pochtabank.ru
+# Other banks (2026-11-24)
+domain:alfabank.ru
+domain:alfa-bank.ru
+domain:gazprombank.ru
+domain:gpb.ru
+domain:raiffeisen.ru
+domain:rshb.ru
+domain:sovcombank.ru
+domain:halvacard.ru
+domain:open.ru
+domain:homebank.ru
+domain:homecredit.ru
+domain:mkb.ru
+domain:psbank.ru
+domain:uralsib.ru
+domain:rsb.ru
+domain:bspb.ru
+domain:akbars.ru
+domain:otpbank.ru
+domain:mtsbank.ru
+domain:bankdomrf.ru
+domain:wb-bank.ru
+# Payments, central bank (2026-11-24)
+domain:nspk.ru
+domain:mironline.ru  # own NS
+domain:yoomoney.ru
+domain:yookassa.ru
+domain:qiwi.com
+domain:qiwi.ru
+domain:cbr.ru  # DDoS-Guard
+# Яндекс, added 2026-12-04
+domain:yandex-bank.net  # Яндекс Банк | ip: apex-nx | v2fly category-bank-ru, yandex; unrkn
+domain:yb-payment.ru  # Яндекс Банк, платежи | ip: domain-only Яндекс Облако AS200350 | v2fly yandex, category-bank-ru
+# Сбер, added 2026-12-04
+domain:sberbank-tele.com  # Сбербанк-Телеком, push-шлюз | ip: in-set AS207104 (BiZone) | v2fly sber; w1zardz data/services/30-banks.json
+domain:payecom.ru  # Сбер, интернет-эквайринг | ip: in-set AS35237 | v2fly sber
+domain:platiecom.ru  # Сбер, интернет-эквайринг | ip: in-set AS35237 | v2fly sber
+domain:sberspasibo.ru  # СберСпасибо | ip: in-set AS51115 (Qrator) | v2fly sber, sberbank
+domain:spasibosberbank.ru  # СберСпасибо | ip: in-set AS51115 (Qrator) | v2fly sber, sberbank
+# Т-Банк, added 2026-12-04
+domain:t-bank-app.ru  # Т-Банк, API приложения | ip: domain-only EdgeCenter AS210756 (on=no) | v2fly tbank-ru; w1zardz 30-banks.json (api., cdn., id.)
+domain:t-static.ru  # Т-Банк, статика | ip: apex-nx | v2fly tbank-ru; unrkn; w1zardz 30-banks.json (cdn.t-static.ru)
+domain:t-bank.ru  # Т-Банк | ip: in-set AS43399 | t-bank.ru -> 178.130.128.27 AS43399 (RIPEstat 2026-12-04); 301 на www.tbank.ru
+domain:t-finance.ru  # Т-Банк | ip: in-set AS43399 | v2fly tbank-ru
+domain:my-tbank.ru  # Т-Банк | ip: in-set AS43399 | v2fly tbank-ru
+domain:dolyame.ru  # Т-Банк, Долями | ip: in-set AS43399 | v2fly tbank-ru; w1zardz 30-banks.json
+domain:tinkoffinsurance.ru  # Т-Страхование | ip: in-set AS43399 | v2fly tbank-ru; unrkn
+domain:tinsurance.ru  # Т-Страхование | ip: in-set AS43399 | v2fly tbank-ru
+domain:tinkoffjournal.ru  # Т-Ж | ip: in-set AS51115 (Qrator) | v2fly tbank-ru
+# МТС, МегаФон, added 2026-12-04
+domain:mtsdengi.ru  # МТС Деньги (МТС Банк) | ip: in-set AS207104 (BiZone) | v2fly mts-ru, category-bank-ru; unrkn

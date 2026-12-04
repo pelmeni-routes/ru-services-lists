@@ -1,0 +1,19 @@
+# telecom: domains of Russian online services.
+# Syntax of v2fly/domain-list-community: domain: = the domain and all its subdomains, full: = this host only.
+# Rows from 2026-11-24: resolved via 77.88.8.8 on that date. Rows added 2026-12-04: company | where the address is
+# (resolved via 77.88.8.8; in-set = covered by data/as.tsv, domain-only = only by domain) | source:
+# v2fly = v2fly/domain-list-community data/<file> @e96d9407, unrkn = UnRKN/ru-blocklist @155441a5,
+# w1zardz = w1zardz/amnezia-vpn-russia-split-tunneling.
+# Mobile operators (2026-11-24)
+domain:mts.ru
+domain:megafon.ru
+domain:beeline.ru
+domain:t2.ru
+domain:tele2.ru
+domain:rt.ru  # Rostelecom
+domain:rostelecom.ru  # Rostelecom
+# Сбер, added 2026-12-04
+domain:sbermobile.ru  # СберМобайл, оператор | ip: in-set AS207104 (BiZone) | v2fly sber
+# МТС, МегаФон, added 2026-12-04
+domain:mymts.ru  # МТС, приложение «Мой МТС» | ip: in-set AS51115 (Qrator) | v2fly mts-ru
+domain:yota.ru  # Yota (МегаФон), ЛК | ip: частично: 1 из 2 адресов в наборе (AS31213) | v2fly megafon; unrkn

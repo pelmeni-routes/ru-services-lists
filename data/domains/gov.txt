@@ -1,0 +1,27 @@
+# gov: domains of Russian online services.
+# Syntax of v2fly/domain-list-community: domain: = the domain and all its subdomains, full: = this host only.
+# Rows from 2026-11-24: resolved via 77.88.8.8 on that date. Rows added 2026-12-04: company | where the address is
+# (resolved via 77.88.8.8; in-set = covered by data/as.tsv, domain-only = only by domain) | source:
+# v2fly = v2fly/domain-list-community data/<file> @e96d9407, unrkn = UnRKN/ru-blocklist @155441a5,
+# w1zardz = w1zardz/amnezia-vpn-russia-split-tunneling.
+# Government services (2026-11-24)
+domain:gosuslugi.ru
+domain:gu-st.ru
+domain:nalog.gov.ru
+domain:nalog.ru
+domain:mos.ru
+domain:emias.info
+domain:sfr.gov.ru
+domain:goskey.ru
+domain:digital.gov.ru
+domain:pochta.ru
+domain:rzd.ru
+# Госсервисы, added 2026-12-04
+domain:gov.ru  # федеральные органы (*.gov.ru) | ip: in-set после добавления AS8291/AS43797 (часть) | v2fly category-gov-ru; unrkn; roscomvpn data/whitelist
+domain:government.ru  # Правительство РФ | ip: in-set после добавления AS8291 | v2fly category-gov-ru; unrkn
+domain:kremlin.ru  # Администрация Президента | ip: in-set после добавления AS8291 | v2fly category-gov-ru; roscomvpn data/whitelist
+domain:mvd.ru  # МВД | ip: domain-only AS51464 (Mitigator) | v2fly category-gov-ru; unrkn
+domain:emias.ru  # ЕМИАС | ip: in-set AS209030 (Kaspersky) | emias.ru -> 82.202.189.136 AS209030 (RIPEstat 2026-12-04); 301 на emias.info
+domain:mosreg.ru  # Подмосковье | ip: in-set AS201706 (Servicepipe) | v2fly category-gov-ru; unrkn
+domain:chestnyznak.ru  # Честный знак (маркировка) | ip: domain-only DDoS-Guard AS57724 (on=no) | chestnyznak.ru -> 91.215.42.240 AS57724 (RIPEstat 2026-12-04); MX mx01.crpt.ru, mx03.crpt.ru (ЦРПТ, оператор системы)
+domain:markirovka.ru  # Честный знак (маркировка) | ip: domain-only DDoS-Guard AS57724 (on=no) | markirovka.ru -> 91.215.43.140 AS57724 (RIPEstat 2026-12-04); сайт сообщества «Честный знак», раздел ЦРПТ; NS как у chestnyznak.ru

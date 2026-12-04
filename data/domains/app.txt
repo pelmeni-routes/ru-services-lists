@@ -1,0 +1,44 @@
+# app: domains of Russian online services.
+# Syntax of v2fly/domain-list-community: domain: = the domain and all its subdomains, full: = this host only.
+# Rows from 2026-11-24: resolved via 77.88.8.8 on that date. Rows added 2026-12-04: company | where the address is
+# (resolved via 77.88.8.8; in-set = covered by data/as.tsv, domain-only = only by domain) | source:
+# v2fly = v2fly/domain-list-community data/<file> @e96d9407, unrkn = UnRKN/ru-blocklist @155441a5,
+# w1zardz = w1zardz/amnezia-vpn-russia-split-tunneling.
+# Sber and its services, Rambler (2026-11-24)
+domain:sberdevices.ru  # EdgeCenter
+domain:salute.ru  # EdgeCenter
+domain:sberhealth.ru
+domain:okko.tv
+domain:zvuk.com
+domain:rambler.ru
+domain:lenta.ru
+domain:gazeta.ru
+domain:championat.com
+domain:afisha.ru
+# Video and music (2026-11-24)
+domain:rutube.ru
+domain:rutubelist.ru
+domain:premier.one
+domain:start.ru
+domain:ivi.ru
+domain:ivi.tv
+domain:wink.ru
+domain:kion.ru
+# Other (2026-11-24)
+domain:2gis.ru
+domain:2gis.com
+domain:hh.ru
+domain:hhcdn.ru
+domain:kaspersky.ru
+domain:kaspersky.com
+domain:aeroflot.ru
+# Сбер, added 2026-12-04
+domain:salutejazz.ru  # SaluteJazz, звонки Сбера | ip: in-set AS51115 (Qrator) | unrkn; w1zardz 30-banks.json
+domain:giga.chat  # GigaChat (Сбер) | ip: in-set AS51115 (Qrator) | v2fly sber
+# Крупные сервисы, которых не было в наборе, added 2026-12-04:
+domain:cian.ru  # ЦИАН | ip: in-set AS201706 (Servicepipe): cian.ru, api.cian.ru | v2fly cian; unrkn; своей AS нет (RIPEstat searchcomplete 2026-12-04)
+domain:cdn-cian.ru  # ЦИАН, статика | ip: domain-only Яндекс Облако CDN AS215013 | резолв static.cdn-cian.ru 2026-12-04
+domain:zarplata.ru  # HeadHunter, Зарплата.ру | ip: in-set AS47724 | v2fly headhunter
+# Витрина ТВ (AS41718 в as.tsv), added 2026-12-04
+domain:mediavitrina.ru  # Витрина ТВ | ip: in-set после добавления AS41718 (player.mediavitrina.ru) | w1zardz data/services/50-media.json; апекс отдаёт адреса 10.0.0.0/8
+domain:vitrina.tv  # Витрина ТВ | ip: domain-only DDoS-Guard AS57724 (on=no) | vitrina.tv -> 95.129.236.190 AS57724 (RIPEstat 2026-12-04); на сайте ООО «Витрина ТВ», плеер player.mediavitrina.ru

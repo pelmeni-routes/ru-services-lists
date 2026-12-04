@@ -1,0 +1,72 @@
+# vk: domains of Russian online services.
+# Syntax of v2fly/domain-list-community: domain: = the domain and all its subdomains, full: = this host only.
+# Rows from 2026-11-24: resolved via 77.88.8.8 on that date. Rows added 2026-12-04: company | where the address is
+# (resolved via 77.88.8.8; in-set = covered by data/as.tsv, domain-only = only by domain) | source:
+# v2fly = v2fly/domain-list-community data/<file> @e96d9407, unrkn = UnRKN/ru-blocklist @155441a5,
+# w1zardz = w1zardz/amnezia-vpn-russia-split-tunneling.
+# VK: VK, OK, Mail, MAX, Dzen, RuStore (2026-11-24)
+domain:vk.com
+domain:vk.ru
+domain:vk.me
+domain:vk.cc
+domain:vk.link
+domain:vkontakte.ru
+domain:userapi.com
+domain:vkuser.net
+domain:vk-cdn.net  # NS vkontakte.ru
+domain:vkuseraudio.net
+domain:vkuservideo.net
+domain:vkuserlive.net
+domain:vk-portal.net
+domain:vkvideo.ru
+domain:vkplay.ru
+domain:vkplay.live
+domain:vk.company
+domain:vk-analytics.ru  # NS mail.ru
+domain:sferum.ru  # NS vkontakte.ru, M100 colocation
+domain:mail.ru
+domain:imgsmail.ru
+domain:mradx.net
+domain:list.ru
+domain:bk.ru
+domain:inbox.ru
+domain:internet.ru
+domain:ok.ru
+domain:odnoklassniki.ru
+domain:okcdn.ru
+domain:mycdn.me
+domain:max.ru
+domain:oneme.ru
+domain:tamtam.chat
+domain:dzen.ru
+domain:rustore.ru
+domain:youla.ru
+# VK, added 2026-12-04
+domain:userapi.ru  # VK | ip: in-set AS47541 | v2fly vk
+domain:vkuserphoto.ru  # VK | ip: in-set AS47541 | v2fly vk; unrkn
+domain:vkuseraudio.com  # VK | ip: in-set AS47541 | v2fly vk
+domain:vkuseraudio.ru  # VK | ip: in-set AS47541 | v2fly vk
+domain:vkuservideo.com  # VK | ip: in-set AS47541 | v2fly vk
+domain:vkuservideo.ru  # VK | ip: in-set AS47541 | v2fly vk
+domain:vkusercdn.ru  # VK | ip: in-set AS47541 | v2fly vk
+domain:vkcdnservice.com  # VK | ip: in-set AS47541 | v2fly vk
+domain:mvk.com  # VK | ip: in-set AS47541 | v2fly vk; unrkn
+domain:vkontakte.com  # VK | ip: in-set AS47541 | v2fly vk
+domain:vk-apps.com  # VK | ip: in-set AS47541 | v2fly mailru-group
+domain:vk-apps.ru  # VK | ip: in-set AS47541 | v2fly mailru-group
+domain:vkmessenger.com  # VK | ip: in-set AS47541 | v2fly vk
+domain:vkmessenger.app  # VK | ip: in-set AS47541 | v2fly vk
+domain:vkclips.app  # VK | ip: in-set AS47541 | v2fly mailru-group; unrkn
+domain:vkpay.ru  # VK Pay | ip: in-set AS47764 | v2fly vk
+domain:vkpay.com  # VK Pay | ip: in-set AS47764 | v2fly vk
+domain:vkpay.io  # VK Pay | ip: in-set AS47764 | v2fly vk
+domain:vkpay.app  # VK Pay | ip: in-set AS47764 | v2fly vk
+domain:vk.team  # VK Teams | ip: in-set AS47764 | v2fly mailru-group; unrkn
+domain:cdn-vk.ru  # VK, статика OK | ip: apex-nx | v2fly mailru-group (st-ok.cdn-vk.ru); unrkn
+domain:mrgcdn.ru  # Mail.ru | ip: apex-nx | v2fly mailru-group; unrkn
+domain:vmailru.net  # Mail.ru | ip: in-set AS47764 | v2fly mailru-group
+domain:appsmail.ru  # Mail.ru | ip: in-set AS47764 | v2fly mailru-group
+domain:attachmail.ru  # Mail.ru, вложения | ip: in-set AS47764 | v2fly mailru-group
+domain:apiok.ru  # OK, API | ip: in-set AS47764 | v2fly mailru-group
+domain:odkl.ru  # OK | ip: in-set AS47764 | v2fly mailru-group
+domain:ok.me  # OK | ip: in-set AS47764 | v2fly mailru-group

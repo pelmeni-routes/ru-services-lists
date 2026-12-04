@@ -1,0 +1,30 @@
+# yandex: domains of Russian online services.
+# Syntax of v2fly/domain-list-community: domain: = the domain and all its subdomains, full: = this host only.
+# Rows from 2026-11-24: resolved via 77.88.8.8 on that date. Rows added 2026-12-04: company | where the address is
+# (resolved via 77.88.8.8; in-set = covered by data/as.tsv, domain-only = only by domain) | source:
+# v2fly = v2fly/domain-list-community data/<file> @e96d9407, unrkn = UnRKN/ru-blocklist @155441a5,
+# w1zardz = w1zardz/amnezia-vpn-russia-split-tunneling.
+# Yandex (2026-11-24)
+domain:yandex.ru
+domain:ya.ru
+domain:yandex.net
+domain:yandex.com
+domain:yastatic.net
+domain:yandex.st
+domain:yadi.sk
+domain:naydex.net
+domain:turbopages.org
+domain:go.yandex
+domain:kinopoisk.ru
+domain:auto.ru  # Yandex Cloud
+domain:edadeal.ru
+domain:adfox.ru
+domain:yandexadexchange.net
+# Яндекс, added 2026-12-04
+domain:clck.ru  # Яндекс, короткие ссылки | ip: in-set AS13238 | v2fly yandex; unrkn
+domain:ya.cc  # Яндекс, короткие ссылки | ip: in-set AS13238 | v2fly yandex; unrkn
+domain:yastat.net  # Яндекс, статика | ip: in-set AS13238 | v2fly yandex; unrkn
+domain:yastatic-net.ru  # Яндекс, статика | ip: in-set AS13238 | v2fly yandex; unrkn
+domain:yandexwebcache.net  # Яндекс | ip: in-set AS13238 | v2fly yandex; unrkn
+domain:static-storage.net  # Яндекс | ip: in-set AS13238 | v2fly yandex
+domain:clstorage.net  # Кинопоиск, хранилище | ip: in-set AS13238 | v2fly yandex (kinopoisk-ru.clstorage.net)
