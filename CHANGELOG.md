@@ -2,6 +2,73 @@
 
 ## Unreleased
 
+## 2026-12-04T20:21Z
+
+fetched 2026-12-04T17:30Z
+
+ipv4 +0 -0, ipv6 +0 -0, domains +43 -0, checkers +8 -0
+
+### domains
+
+```diff
++domain:bi.zone
++domain:cbrpay.ru
++domain:crpt.ru
++domain:crptech.ru
++domain:dadata.ru
++domain:dom.ru
++domain:ebs.ru
++domain:edna.ru
++domain:gibdd.ru
++domain:gid.ru
++domain:gismeteo.ru
++domain:goldapple.ru
++domain:inappstory.ru
++domain:kaspersky-labs.com
++domain:lemanapro.ru
++domain:lenta.com
++domain:litres.ru
++domain:megamarket.tech
++domain:mfms.ru
++domain:mindbox.ru
++domain:multiqr.ru
++domain:nsis.ru
++domain:platimultiqr.ru
++domain:platiqr.ru
++domain:rosreestr.ru
++domain:russianpost.ru
++domain:s7.ru
++domain:secure-card-payment.ru
++domain:secure-payment-way.ru
++domain:securecardpayment.ru
++domain:securepaymentgateway.ru
++domain:securepaymentway.ru
++domain:t-bank-app.su
++domain:t-sign-app.ru
++domain:tb.ru
++domain:tutu.ru
++domain:uxfeedback.ru
++domain:vkusvill.ru
++domain:vseinstrumenti.ru
++domain:x5paket.ru
++domain:x5static.net
++domain:yandex-net.ru
++full:pushserver.edna.id
+```
+
+### checkers
+
+```diff
++domain:appmetrica.io
++domain:facct.ru
++domain:nsc-lab.io
++domain:safepayonline.ru
++domain:tns-counter.ru
++domain:yandexmetrica.com
++full:stun.fitauto.ru
++full:webrtc.exolve.ru
+```
+
 ## 2026-12-04T19:02Z
 
 fetched 2026-12-04T17:30Z
