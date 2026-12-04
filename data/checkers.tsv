@@ -25,10 +25,10 @@ full	tracker.my.com	ru-tracker	direct+block	yes	v2fly mailru-group (MyTracker); 
 domain	mytrk.link	ru-tracker	direct+block	yes	v2fly mailru-group (ссылки MyTracker); -> 90.156.232.26 AS47764
 domain	apptracer.ru	ru-tracker	direct+block	yes	v2fly mailru-group (@telemetry); apptracer.ru -> 217.20.147.7 AS47764
 full	stun.sberbank.ru	ru-stun	direct+block	yes	публичный код определения IP (xtclovver/RKNHardering, assets/stun_targets_ru.json); публично не резолвится с 77.88.8.8 (2026-12-04)
-domain	ipify.org	foreign-checker	direct-only	no	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:90: api.ipify.org); roscomvpn category-ru «Direct for checkers»; Cloudflare AS13335 / AS18450
-domain	ifconfig.me	foreign-checker	direct-only	no	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:73); roscomvpn; Google AS396982
-full	checkip.amazonaws.com	foreign-checker	direct-only	no	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:85); roscomvpn; AWS AS16509 — только full, суффикс amazonaws.com нельзя
-domain	ip.sb	foreign-checker	direct-only	no	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:95,100: api-ipv4.ip.sb, api-ipv6.ip.sb); roscomvpn; Cloudflare
+domain	ipify.org	foreign-checker	direct-only	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:90: api.ipify.org); roscomvpn category-ru «Direct for checkers»; Cloudflare AS13335 / AS18450
+domain	ifconfig.me	foreign-checker	direct-only	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:73); roscomvpn; Google AS396982
+full	checkip.amazonaws.com	foreign-checker	direct-only	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:85); roscomvpn; AWS AS16509 — только full, суффикс amazonaws.com нельзя
+domain	ip.sb	foreign-checker	direct-only	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:95,100: api-ipv4.ip.sb, api-ipv6.ip.sb); roscomvpn; Cloudflare
 domain	ipapi.is	foreign-geoip	direct-only	no	публичный код определения IP (xtclovver/RKNHardering, GeoIpChecker.kt:85); roscomvpn category-ru
 domain	iplocate.io	foreign-geoip	direct-only	no	GeoIpChecker.kt:87; roscomvpn category-ru
 domain	ipquery.io	foreign-geoip	direct-only	no	GeoIpChecker.kt:88

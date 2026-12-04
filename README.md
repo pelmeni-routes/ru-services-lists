@@ -42,7 +42,7 @@
 - **Общие CDN и хостинги — только доменами.** Если сервис отдаётся через CDN или хостинг с сотнями сторонних клиентов, в набор попадают домены сервиса, а не сети CDN.
 - **Домены** сервисов по категориям, включая домены операторов связи.
 - **Сервисы определения IP-адреса, трекеры и MAX.** Российские сервисы определения адреса (`ip.mail.ru`, `ipv4-internet.yandex.net`, `2ip.ru` и другие), счётчики и SDK аналитики, мессенджер MAX. Применяются так же, как остальной набор: в клиенте напрямую, на сервере — запрет, если он включён.
-- **Зарубежные сервисы определения IP-адреса** — отдельный файл, выключен по умолчанию (почему — в «Ограничениях»).
+- **Зарубежные сервисы определения IP-адреса** — отдельный файл, подключается по выбору и только в клиенте (почему — в «Ограничениях»).
 
 Каждая строка данных содержит доказательство и дату проверки. Как предложить сервис — [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -342,7 +342,7 @@ rm -rf "$dir"
 
 - **Ложные срабатывания.** В набор входят сети российских служб защиты от DDoS и CDN, через которые работают банки и госсервисы. За ними есть и другие сайты: правила маршрутизации отправят их напрямую, а запрет на сервере закроет и их. Сообщить о таком сайте — issue «Ложное срабатывание».
 - **Набор неполный.** Сервисы на общих CDN входят в него только доменами, и соединение по адресу без домена правило не поймает. Новые сети компаний, сторонние SDK и сервисы определения IP-адреса попадают в набор только после проверки и следующей сборки.
-- **Зарубежные сервисы определения IP-адреса выключены по умолчанию** и лежат отдельно в `checkers-direct-only.txt` (ipify, ifconfig.me, checkip.amazonaws.com и другие). Российские приложения к ним обращаются, но это сервисы общего назначения, ими пользуются приложения по всему миру. Если направить их напрямую, все приложения на устройстве получат от них адрес основного канала, а Cloudflare, AWS и другие владельцы этих сервисов будут его видеть. Решает администратор, поэтому файл подключается вручную и только в клиенте; на сервере эти сервисы не запрещаются.
+- **Зарубежные сервисы определения IP-адреса** (ipify, ifconfig.me, checkip.amazonaws.com, ip.sb) лежат отдельно в `checkers-direct-only.txt` и в общий набор не входят. Зарубежные сервисы геолокации (ipapi.is, iplocate.io и другие) описаны в `data/checkers.tsv`, но в выпуск не попадают. Российские приложения к ним обращаются, но это сервисы общего назначения, ими пользуются приложения по всему миру. Если направить их напрямую, все приложения на устройстве получат от них адрес основного канала, а Cloudflare, AWS и другие владельцы этих сервисов будут его видеть. Решает администратор, поэтому файл подключается вручную и только в клиенте. Без него приложение может увидеть, что российские и зарубежные сервисы возвращают разные адреса. На сервере эти сервисы не запрещаются.
 
 ## Как предложить изменение
 
@@ -400,7 +400,7 @@ Before turning it on, consider:
 - Public clouds (Yandex Cloud, Selectel, Cloud.ru, MTS Cloud) are not included; cloud, colocation and server rental networks inside company ASes (for example VK Cloud in AS47764) are subtracted. Shared CDNs and hosting are covered by service domains only.
 - Domains by category.
 - Russian IP address lookup services, analytics trackers and the MAX messenger: same as the rest of the set, direct in the client, denied on the server if that rule is on.
-- Foreign IP address lookup services: separate file, off by default.
+- Foreign IP address lookup services: separate file, opt-in, client side only.
 
 Each data row carries evidence and a check date. To propose a service see [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -450,7 +450,7 @@ Configuration examples for nftables, sing-box, mihomo, Xray, Happ and MikroTik a
 
 - False positives: other sites behind the included DDoS protection and CDN networks go direct under the routing rules and are denied by the server rule if it is on. Report them with the "False positive" issue template.
 - The set is incomplete: services on shared CDNs are listed by domain only, so a connection by address without a domain is not matched; new company networks, third-party SDKs and IP lookup services get in only after a check and the next build.
-- Foreign IP address lookup services (`checkers-direct-only.txt`: ipify, ifconfig.me, checkip.amazonaws.com and others) are off by default. Russian apps use them, but they are general-purpose services used by apps worldwide. Routed direct, they return the main link's address to every app on the device, and Cloudflare, AWS and the other owners see that address. It is the administrator's call, so the file is opt-in, client side only, never denied on the server.
+- Foreign IP address lookup services (ipify, ifconfig.me, checkip.amazonaws.com, ip.sb) are kept apart in `checkers-direct-only.txt` and are not part of the main set. Foreign geolocation services (ipapi.is, iplocate.io and others) are described in `data/checkers.tsv` but not released. Russian apps use them, but they are general-purpose services used by apps worldwide. Routed direct, they return the main link's address to every app on the device, and Cloudflare, AWS and the other owners see that address. It is the administrator's call, so the file is opt-in, client side only. Without it an app can see that Russian and foreign services return different addresses. These services are never denied on the server.
 
 ### Proposing changes
 
