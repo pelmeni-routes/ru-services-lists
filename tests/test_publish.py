@@ -44,6 +44,8 @@ def test_publish_once(work, tmp_path):
     r = publish(work, d)
     assert r.returncode == 0 and r.stdout.startswith("release unchanged")
     assert git(remote, "rev-parse", "release") == head
+    assert git(remote, "ls-tree", "--name-only", "status").split() == ["last-build.txt"]
+    assert git(remote, "show", "status:last-build.txt").endswith(git(work, "rev-parse", "HEAD"))
 
 
 @pytest.mark.parametrize("missing", ["manifest.json", "manifest.json.sig"])
