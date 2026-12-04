@@ -84,7 +84,7 @@ https://cdn.jsdelivr.net/gh/pelmeni-routes/ru-services-lists@release/<файл>
 
 ## Как обновляется
 
-Сборка идёт каждый день в 02:20 UTC (05:20 МСК), а также при каждом изменении `data/` в `main`. Ветка `release` перезаписывается только если набор изменился. raw.githubusercontent.com кэширует файлы до 5 минут, jsDelivr — до 12 часов. Обновлять файлы у себя достаточно раз в сутки.
+Сборка идёт каждый день в 02:20 UTC (05:20 МСК), а также при каждом изменении `data/` в `main`. Ветка `release` перезаписывается только если набор изменился. В ветке `status` один файл `last-build.txt`: время последней успешной сборки и коммит `main`, из которого она собрана; он обновляется при каждой сборке, даже если набор не изменился. raw.githubusercontent.com кэширует файлы до 5 минут, jsDelivr — до 12 часов. Обновлять файлы у себя достаточно раз в сутки.
 
 `fetched` в `manifest.json` — время последнего изменения сетей, а не последней проверки: если префиксы не изменились, оно остаётся прежним. Признака «проверено сегодня» в выпуске нет; когда набор менялся в последний раз, видно по [CHANGELOG.md](CHANGELOG.md) и по дате коммита ветки `release`.
 
@@ -342,7 +342,7 @@ rm -rf "$dir"
 
 - **Ложные срабатывания.** В набор входят сети российских служб защиты от DDoS и CDN, через которые работают банки и госсервисы. За ними есть и другие сайты: правила маршрутизации отправят их напрямую, а запрет на сервере закроет и их. Сообщить о таком сайте — issue «Ложное срабатывание».
 - **Набор неполный.** Сервисы на общих CDN входят в него только доменами, и соединение по адресу без домена правило не поймает. Новые сети компаний, сторонние SDK и сервисы определения IP-адреса попадают в набор только после проверки и следующей сборки.
-- **Зарубежные сервисы определения IP-адреса** (ipify, ifconfig.me, checkip.amazonaws.com, ip.sb) лежат отдельно в `checkers-direct-only.txt` и в общий набор не входят. Зарубежные сервисы геолокации (ipapi.is, iplocate.io и другие) описаны в `data/checkers.tsv`, но в выпуск не попадают. Российские приложения к ним обращаются, но это сервисы общего назначения, ими пользуются приложения по всему миру. Если направить их напрямую, все приложения на устройстве получат от них адрес основного канала, а Cloudflare, AWS и другие владельцы этих сервисов будут его видеть. Решает администратор, поэтому файл подключается вручную и только в клиенте. Без него приложение может увидеть, что российские и зарубежные сервисы возвращают разные адреса. На сервере эти сервисы не запрещаются.
+- **Зарубежные сервисы определения IP-адреса** (ipify, ifconfig.me, checkip.amazonaws.com) лежат отдельно в `checkers-direct-only.txt` и в общий набор не входят. Зарубежные сервисы геолокации (ipapi.is, iplocate.io и другие) описаны в `data/checkers.tsv`, но в выпуск не попадают. Российские приложения к ним обращаются, но это сервисы общего назначения, ими пользуются приложения по всему миру. Если направить их напрямую, все приложения на устройстве получат от них адрес основного канала, а Cloudflare, AWS и другие владельцы этих сервисов будут его видеть. Решает администратор, поэтому файл подключается вручную и только в клиенте. Без него приложение может увидеть, что российские и зарубежные сервисы возвращают разные адреса. На сервере эти сервисы не запрещаются.
 
 ## Как предложить изменение
 
@@ -419,7 +419,7 @@ https://cdn.jsdelivr.net/gh/pelmeni-routes/ru-services-lists@release/<file>
 
 ### Updates
 
-Builds run daily at 02:20 UTC and on every change of `data/` in `main`. The `release` branch is rewritten only when the set changes. raw.githubusercontent.com caches files for up to 5 minutes, jsDelivr for up to 12 hours.
+Builds run daily at 02:20 UTC and on every change of `data/` in `main`. The `release` branch is rewritten only when the set changes. The `status` branch holds one file, `last-build.txt`: the time of the last successful build and the `main` commit it was built from; it is updated by every build, also when the set is unchanged. raw.githubusercontent.com caches files for up to 5 minutes, jsDelivr for up to 12 hours.
 
 `fetched` in `manifest.json` is the time the networks last changed, not the time of the last check: while the prefixes stay the same, it stays the same. A release has no "checked today" mark; when the set last changed is shown by [CHANGELOG.md](CHANGELOG.md) and the commit date of the `release` branch.
 
@@ -450,7 +450,7 @@ Configuration examples for nftables, sing-box, mihomo, Xray, Happ and MikroTik a
 
 - False positives: other sites behind the included DDoS protection and CDN networks go direct under the routing rules and are denied by the server rule if it is on. Report them with the "False positive" issue template.
 - The set is incomplete: services on shared CDNs are listed by domain only, so a connection by address without a domain is not matched; new company networks, third-party SDKs and IP lookup services get in only after a check and the next build.
-- Foreign IP address lookup services (ipify, ifconfig.me, checkip.amazonaws.com, ip.sb) are kept apart in `checkers-direct-only.txt` and are not part of the main set. Foreign geolocation services (ipapi.is, iplocate.io and others) are described in `data/checkers.tsv` but not released. Russian apps use them, but they are general-purpose services used by apps worldwide. Routed direct, they return the main link's address to every app on the device, and Cloudflare, AWS and the other owners see that address. It is the administrator's call, so the file is opt-in, client side only. Without it an app can see that Russian and foreign services return different addresses. These services are never denied on the server.
+- Foreign IP address lookup services (ipify, ifconfig.me, checkip.amazonaws.com) are kept apart in `checkers-direct-only.txt` and are not part of the main set. Foreign geolocation services (ipapi.is, iplocate.io and others) are described in `data/checkers.tsv` but not released. Russian apps use them, but they are general-purpose services used by apps worldwide. Routed direct, they return the main link's address to every app on the device, and Cloudflare, AWS and the other owners see that address. It is the administrator's call, so the file is opt-in, client side only. Without it an app can see that Russian and foreign services return different addresses. These services are never denied on the server.
 
 ### Proposing changes
 

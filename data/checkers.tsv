@@ -7,8 +7,8 @@ domain	tamtam.chat	max	direct+block	yes	v2fly mailru-group (предшестве
 full	ipv4-internet.yandex.net	ru-checker	direct+block	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:53: /api/v0/ip); ipv4-internet.yandex.net -> 5.45.196.64 AS13238
 full	ipv6-internet.yandex.net	ru-checker	direct+block	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:58); AAAA 2a02:6b8::5d7
 full	ip.mail.ru	ru-checker	direct+block	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:68); ip.mail.ru -> 185.16.148.93 AS47764
-domain	2ip.ru	ru-checker	direct+block	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:48); roscomvpn-geosite data/category-ru «Direct for checkers»; UnRKN ru-blocklist; -> 188.40.167.82 Hetzner, только домен
-domain	sypexgeo.net	ru-checker	direct+block	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:63: api.sypexgeo.net/json/); roscomvpn category-ru; -> Selectel/Hetzner, только домен
+domain	2ip.ru	ru-checker	direct+block	no	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:48); roscomvpn-geosite data/category-ru «Direct for checkers»; UnRKN ru-blocklist; -> 188.40.167.82 Hetzner, только домен; в приложениях из RuStore (61 APK, 2026-12-04) не встречается, оставлен открытым для людей
+domain	sypexgeo.net	ru-checker	direct+block	no	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:63: api.sypexgeo.net/json/); roscomvpn category-ru; -> Selectel/Hetzner, только домен; в приложениях из RuStore (61 APK, 2026-12-04) не встречается, оставлен открытым для людей
 full	mc.yandex.ru	ru-tracker	direct+block	yes	Яндекс Метрика
 full	appmetrica.yandex.ru	ru-tracker	direct+block	yes	AppMetrica
 full	appmetrica.yandex.net	ru-tracker	direct+block	yes	AppMetrica
@@ -28,7 +28,7 @@ full	stun.sberbank.ru	ru-stun	direct+block	yes	публичный код опр�
 domain	ipify.org	foreign-checker	direct-only	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:90: api.ipify.org); roscomvpn category-ru «Direct for checkers»; Cloudflare AS13335 / AS18450
 domain	ifconfig.me	foreign-checker	direct-only	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:73); roscomvpn; Google AS396982
 full	checkip.amazonaws.com	foreign-checker	direct-only	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:85); roscomvpn; AWS AS16509 — только full, суффикс amazonaws.com нельзя
-domain	ip.sb	foreign-checker	direct-only	yes	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:95,100: api-ipv4.ip.sb, api-ipv6.ip.sb); roscomvpn; Cloudflare
+domain	ip.sb	foreign-checker	direct-only	no	публичный код определения IP (xtclovver/RKNHardering, IpComparisonChecker.kt:95,100: api-ipv4.ip.sb, api-ipv6.ip.sb); roscomvpn; Cloudflare; в приложениях из RuStore (61 APK, 2026-12-04) не встречается, оставлен открытым для людей
 domain	ipapi.is	foreign-geoip	direct-only	no	публичный код определения IP (xtclovver/RKNHardering, GeoIpChecker.kt:85); roscomvpn category-ru
 domain	iplocate.io	foreign-geoip	direct-only	no	GeoIpChecker.kt:87; roscomvpn category-ru
 domain	ipquery.io	foreign-geoip	direct-only	no	GeoIpChecker.kt:88
@@ -42,3 +42,4 @@ domain	appmetrica.io	ru-tracker	direct+block	yes	AppMetrica: строка в APK
 domain	facct.ru	ru-tracker	direct+block	yes	F6 (АО «Ф6», ранее F.A.C.C.T.), SDK антифрода: fp-back.facct.ru в APK Альфа-Банк 12.63.47, Lamoda 5.55.0 (RuStore, 2026-12-04); facct.ru 301 на f6.ru; fp-back.facct.ru -> 185.17.9.147 AS49505 Selectel, только домен
 domain	tns-counter.ru	ru-tracker	direct+block	yes	счётчик Mediascope (АО «Медиаскоп», указано на tns-counter.ru): www.tns-counter.ru в APK Иви 26.11.4 (RuStore, 2026-12-04); tns-counter.ru -> 194.226.130.227 AS52016 ADFACT, только домен
 domain	nsc-lab.io	ru-tracker	direct+block	yes	рекламный SDK nsk.ads.sdk: dmp-users.nsc-lab.io в APK Иви 26.11.4, PREMIER 2.137.0 (RuStore, 2026-12-04); whois: LLC «Novaia servisnaia kompaniia» (RU); dmp-users.nsc-lab.io -> 91.208.161.132 AS50652, только домен
+domain	fraudshallnotpass.com	ru-tracker	direct+block	yes	SDK com.fraud.prevention: m-22820.fraudshallnotpass.com в APK Rutube, PREMIER, Золотое Яблоко (RuStore, 2026-12-04); whois: АО «Лаборатория Касперского» (RU)
