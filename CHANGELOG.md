@@ -2,6 +2,30 @@
 
 ## Unreleased
 
+## 2026-12-04T20:33Z
+
+fetched 2026-12-04T20:21Z
+
+ipv4 +0 -0, ipv6 +0 -0, domains +13 -0, checkers +0 -0
+
+### domains
+
+```diff
++domain:cabconnect.org
++domain:driveawaytaxi.org
++domain:network-lc.ru
++domain:rostaxi.org
++domain:studilka.ru
++domain:taxiaid.org
++domain:taxitax.org
++domain:yandexcom.net
++domain:yandexgo.com
++domain:yango.tech
++full:api.diehard.yango.com
++full:mobileproxy.passport.yandex.kz
++full:passport.yandex.kz
+```
+
 ## 2026-12-04T20:28Z
 
 fetched 2026-12-04T20:21Z
