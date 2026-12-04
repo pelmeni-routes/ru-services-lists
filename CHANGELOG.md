@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+## 2026-12-04T20:28Z
+
+fetched 2026-12-04T20:21Z
+
+ipv4 +0 -0, ipv6 +0 -0, domains +0 -0, checkers +1 -2
+
+### checkers
+
+```diff
++domain:fraudshallnotpass.com
+-domain:2ip.ru
+-domain:sypexgeo.net
+```
+
 ## 2026-12-04T20:21Z
 
 fetched 2026-12-04T20:21Z

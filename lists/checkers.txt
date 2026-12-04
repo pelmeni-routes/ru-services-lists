@@ -1,4 +1,3 @@
-domain:2ip.ru
 full:api.oneme.ru
 domain:appmetrica.io
 full:appmetrica.yandex.com
@@ -6,6 +5,7 @@ full:appmetrica.yandex.net
 full:appmetrica.yandex.ru
 domain:apptracer.ru
 domain:facct.ru
+domain:fraudshallnotpass.com
 full:ip.mail.ru
 full:ipv4-internet.yandex.net
 full:ipv6-internet.yandex.net
@@ -19,7 +19,6 @@ domain:safepayonline.ru
 full:startup.mobile.yandex.net
 full:stun.fitauto.ru
 full:stun.sberbank.ru
-domain:sypexgeo.net
 domain:tamtam.chat
 domain:tns-counter.ru
 full:top-fwz1.mail.ru
