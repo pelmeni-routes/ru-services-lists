@@ -1,0 +1,4 @@
+full:checkip.amazonaws.com
+domain:ifconfig.me
+domain:ip.sb
+domain:ipify.org
