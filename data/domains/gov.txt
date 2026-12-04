@@ -25,3 +25,11 @@ domain:emias.ru  # ЕМИАС | ip: in-set AS209030 (Kaspersky) | emias.ru -> 82
 domain:mosreg.ru  # Подмосковье | ip: in-set AS201706 (Servicepipe) | v2fly category-gov-ru; unrkn
 domain:chestnyznak.ru  # Честный знак (маркировка) | ip: domain-only DDoS-Guard AS57724 (on=no) | chestnyznak.ru -> 91.215.42.240 AS57724 (RIPEstat 2026-12-04); MX mx01.crpt.ru, mx03.crpt.ru (ЦРПТ, оператор системы)
 domain:markirovka.ru  # Честный знак (маркировка) | ip: domain-only DDoS-Guard AS57724 (on=no) | markirovka.ru -> 91.215.43.140 AS57724 (RIPEstat 2026-12-04); сайт сообщества «Честный знак», раздел ЦРПТ; NS как у chestnyznak.ru
+# Хосты из APK приложений (RuStore), added 2026-12-04
+domain:ebs.ru  # ЕБС (АО «Центр Биометрических Технологий», на сайте) | ip: domain-only AS12389 Ростелеком (общая сеть) | gost.ebs.ru, cryptosdk.ebs.ru в APK Т-Банк 8.8.1, Авито 238.5 (RuStore, 2026-12-04)
+domain:russianpost.ru  # Почта России | ip: in-set после добавления AS49002 | mobileapp.russianpost.ru в APK Почта России 26.10.0 (RuStore, 2026-12-04)
+domain:crpt.ru  # ЦРПТ, Честный знак | ip: частично: mob.crpt.ru in-set после добавления AS56565, апекс DDoS-Guard AS57724 (on=no) | mob.crpt.ru в APK Госуслуги 28.0.1 (RuStore, 2026-12-04)
+domain:crptech.ru  # ЦРПТ | ip: in-set после добавления AS56565 (mobile-gos-integration.crptech.ru) | APK Госуслуги 28.0.1 (RuStore, 2026-12-04); MX mail.crpt.ru
+domain:rosreestr.ru  # Росреестр | ip: domain-only AS199599 | lk.rosreestr.ru в APK Госуслуги 28.0.1, Домклик 9.49.0 (RuStore, 2026-12-04); MX mail.rosreestr.ru
+domain:gibdd.ru  # МВД, Госавтоинспекция | ip: domain-only: check.gibdd.ru AS44560 (ФКУ ГЦСиЗИ МВД), апекс AS51464 (Mitigator) | check.gibdd.ru в APK Т-Банк 8.8.1, gibdd.ru в Газпромбанк 6.6.2 (RuStore, 2026-12-04)
+domain:nsis.ru  # НСИС (АО «НСИС») | ip: domain-only AS201804 | lk.nsis.ru в APK Газпромбанк 6.6.2, www.nsis.ru в Госуслуги 28.0.1 (RuStore, 2026-12-04)

@@ -50,3 +50,12 @@ domain:x5club.ru  # X5 Клуб | ip: in-set AS44704 | v2fly x5; unrkn
 domain:5post.market  # X5, 5Post | ip: in-set AS44704 | v2fly x5
 domain:chizhik.club  # X5, Чижик | ip: in-set AS201706 (Servicepipe) | v2fly x5
 domain:mm.ru  # Магнит Маркет | ip: domain-only Яндекс Облако AS200350 | v2fly magnit
+# Хосты из APK приложений (RuStore), added 2026-12-04
+domain:vkusvill.ru  # ВкусВилл | ip: частично: апекс in-set AS51115 (Qrator), mobile in-set после добавления AS213506, mobile-longpoll DDoS-Guard (on=no) | APK ВкусВилл 26.21.6 (RuStore, 2026-12-04)
+domain:goldapple.ru  # Золотое Яблоко | ip: частично: апекс in-set AS34879 (NGENIX), api и cards in-set после добавления AS210443 | APK Золотое Яблоко 6.22.0 (RuStore, 2026-12-04)
+domain:x5static.net  # X5, статика Пятёрочки и Перекрёстка | ip: domain-only Яндекс Облако CDN AS215013 | whois: IT IKS 5 TEKHNOLOGII; APK Пятёрочка 4.4.0, Перекрёсток 4.3.0 (RuStore, 2026-12-04)
+domain:x5paket.ru  # X5, Пакет | ip: in-set AS44704 | APK Перекрёсток 4.3.0 (RuStore, 2026-12-04)
+domain:megamarket.tech  # Мегамаркет, API и телеметрия | ip: in-set AS201706 (Servicepipe): api, tracing, error-tracking | whois: LLC «MARKETPLACE»; APK Мегамаркет 6.11 (RuStore, 2026-12-04); v2fly sber
+domain:lemanapro.ru  # Лемана Про | ip: in-set AS51115 (Qrator) | MX mail-05.lemanapro.ru
+domain:lenta.com  # Лента | ip: in-set AS51115 (Qrator) | whois: МК ПАО «Лента»
+domain:vseinstrumenti.ru  # ВсеИнструменты.ру | ip: in-set AS201706 (Servicepipe) | NS ns01.vseinstrumenti.ru

@@ -34,3 +34,11 @@ domain	iplocate.io	foreign-geoip	direct-only	no	GeoIpChecker.kt:87; roscomvpn ca
 domain	ipquery.io	foreign-geoip	direct-only	no	GeoIpChecker.kt:88
 domain	iplookup.it	foreign-geoip	direct-only	no	GeoIpChecker.kt:89
 domain	ipbot.com	foreign-geoip	direct-only	no	GeoIpChecker.kt:90
+domain	safepayonline.ru	ru-checker	direct+block	yes	SDK SberPay (классы npi.spay.*): https://safepayonline.ru/sdk-api/getIp, строка в APK 17 приложений, в т. ч. ЛЕНТА 6.104.0 (RuStore, 2026-12-04); safepayonline.ru -> 84.252.150.82 AS35237 Сбербанк
+full	webrtc.exolve.ru	ru-stun	direct+block	yes	stun:webrtc.exolve.ru:3478 в libexolvesdk.so (Халва – Совкомбанк 7.32.0, RuStore, 2026-12-04); МТС Exolve (АО «МТТ», exolve.ru); webrtc.exolve.ru -> 80.75.132.14 AS21135 МТТ, только домен
+full	stun.fitauto.ru	ru-stun	direct+block	yes	публичный код определения IP (xtclovver/RKNHardering, assets/stun_targets_ru.json:2); stun.fitauto.ru -> 195.208.107.138 AS203514 ROSSKO-K (RU), только домен
+domain	yandexmetrica.com	ru-tracker	direct+block	yes	домен Яндекс Метрики (localmess.github.io, 2025); NS ns3/ns4.yandex.ru; публично не резолвится (77.88.8.8, 2026-12-04)
+domain	appmetrica.io	ru-tracker	direct+block	yes	AppMetrica: строка в APK 44 приложений (RuStore, 2026-12-04); 301 на appmetrica.yandex.com, NS ns3/ns4.yandex.ru; appmetrica.io -> 213.180.204.242 AS13238
+domain	facct.ru	ru-tracker	direct+block	yes	F6 (АО «Ф6», ранее F.A.C.C.T.), SDK антифрода: fp-back.facct.ru в APK Альфа-Банк 12.63.47, Lamoda 5.55.0 (RuStore, 2026-12-04); facct.ru 301 на f6.ru; fp-back.facct.ru -> 185.17.9.147 AS49505 Selectel, только домен
+domain	tns-counter.ru	ru-tracker	direct+block	yes	счётчик Mediascope (АО «Медиаскоп», указано на tns-counter.ru): www.tns-counter.ru в APK Иви 26.11.4 (RuStore, 2026-12-04); tns-counter.ru -> 194.226.130.227 AS52016 ADFACT, только домен
+domain	nsc-lab.io	ru-tracker	direct+block	yes	рекламный SDK nsk.ads.sdk: dmp-users.nsc-lab.io в APK Иви 26.11.4, PREMIER 2.137.0 (RuStore, 2026-12-04); whois: LLC «Novaia servisnaia kompaniia» (RU); dmp-users.nsc-lab.io -> 91.208.161.132 AS50652, только домен

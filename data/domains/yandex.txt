@@ -28,3 +28,5 @@ domain:yastatic-net.ru  # Яндекс, статика | ip: in-set AS13238 | v2
 domain:yandexwebcache.net  # Яндекс | ip: in-set AS13238 | v2fly yandex; unrkn
 domain:static-storage.net  # Яндекс | ip: in-set AS13238 | v2fly yandex
 domain:clstorage.net  # Кинопоиск, хранилище | ip: in-set AS13238 | v2fly yandex (kinopoisk-ru.clstorage.net)
+# Хосты из APK приложений (RuStore), added 2026-12-04
+domain:yandex-net.ru  # Яндекс | ip: in-set AS13238 (proxy.mob.maps) | NS ns3/ns4.yandex.ru; APK 31 приложения (RuStore, 2026-12-04)

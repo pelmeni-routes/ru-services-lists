@@ -74,3 +74,19 @@ domain:tinsurance.ru  # Т-Страхование | ip: in-set AS43399 | v2fly t
 domain:tinkoffjournal.ru  # Т-Ж | ip: in-set AS51115 (Qrator) | v2fly tbank-ru
 # МТС, МегаФон, added 2026-12-04
 domain:mtsdengi.ru  # МТС Деньги (МТС Банк) | ip: in-set AS207104 (BiZone) | v2fly mts-ru, category-bank-ru; unrkn
+# Хосты из APK приложений (RuStore), added 2026-12-04
+domain:cbrpay.ru  # Банк России, цифровой рубль | ip: частично: c2c, b2b, c2g, sub.cbdc — CDNvideo AS57363 (on=no); widget, mp in-set AS41187 (НСПК) | c2c.cbrpay.ru в APK Газпромбанк 6.6.2, МТС Деньги 3.60.0, Ozon Банк 19.45.0, widget.cbrpay.ru в Госуслуги 28.0.1 (RuStore, 2026-12-04); NS ns01.cbrpay.ru и MX relay01.cbrpay.ru в сетях НСПК
+domain:t-bank-app.su  # Т-Банк | ip: частично: api, id, agw, webview in-set AS43399; апекс и cdn EdgeCenter AS210756 (on=no) | APK Т-Банк 8.8.1 (RuStore, 2026-12-04)
+domain:t-sign-app.ru  # Т-Банк | ip: domain-only EdgeCenter AS210756 (on=no) | cdn.t-sign-app.ru в APK Т-Банк 8.8.1 (RuStore, 2026-12-04); NS ns2.t-sign-app.ru -> 185.66.85.67, тот же адрес у ns2.tbank.ru
+domain:tb.ru  # Т-Банк | ip: domain-only Selectel AS50340 | s.tb.ru, t.tb.ru в APK Т-Банк 8.8.1 (RuStore, 2026-12-04); NS ns2.tb.ru -> 185.66.85.67, тот же адрес у ns2.tbank.ru
+domain:mfms.ru  # edna (ООО «ОСК», бывш. MFMS), push-уведомления | ip: частично: pushserver.mfms.ru in-set после добавления AS49684, апекс RU-CENTER AS48287 | APK Т-Банк 8.8.1 (RuStore, 2026-12-04); MX mx01.edna.ru
+domain:edna.ru  # edna (ООО «ОСК») | ip: pushserver.edna.ru in-set после добавления AS49684 | APK Т-Банк 8.8.1 (RuStore, 2026-12-04)
+full:pushserver.edna.id  # edna | ip: in-set после добавления AS49684 | APK Альфа-Банк 12.63.47, класс com.edna.android (RuStore, 2026-12-04); только хост: апекс edna.id в AWS
+domain:securecardpayment.ru  # RBS (ООО «Рунет Бизнес Системс»), платёжный шлюз | ip: in-set после добавления AS60544 | APK Т-Банк 8.8.1, Домклик 9.49.0 (RuStore, 2026-12-04)
+domain:secure-card-payment.ru  # RBS | ip: in-set после добавления AS60544 | APK Домклик 9.49.0, Пятёрочка 4.4.0 (RuStore, 2026-12-04)
+domain:secure-payment-way.ru  # RBS | ip: in-set после добавления AS60544 | APK Домклик 9.49.0, Пятёрочка 4.4.0 (RuStore, 2026-12-04)
+domain:securepaymentgateway.ru  # RBS | ip: in-set после добавления AS60544 | APK Домклик 9.49.0, Пятёрочка 4.4.0 (RuStore, 2026-12-04)
+domain:securepaymentway.ru  # RBS | ip: in-set после добавления AS60544 | APK Домклик 9.49.0, Пятёрочка 4.4.0 (RuStore, 2026-12-04)
+domain:multiqr.ru  # Сбер, оплата по QR | ip: in-set AS35237 | APK 12 приложений, в т. ч. Альфа-Банк 12.63.47, Wildberries 7.9.1000 (RuStore, 2026-12-04)
+domain:platiqr.ru  # Сбер, оплата по QR | ip: in-set AS35237 | APK 11 приложений, в т. ч. Т-Банк 8.8.1, Wildberries 7.9.1000 (RuStore, 2026-12-04)
+domain:platimultiqr.ru  # Сбер, оплата по QR | ip: in-set AS35237 | APK СберБанк Онлайн 17.15.0, Райффайзен 6.73.119 (RuStore, 2026-12-04)

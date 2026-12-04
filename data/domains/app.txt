@@ -42,3 +42,15 @@ domain:zarplata.ru  # HeadHunter, Зарплата.ру | ip: in-set AS47724 | v
 # Витрина ТВ (AS41718 в as.tsv), added 2026-12-04
 domain:mediavitrina.ru  # Витрина ТВ | ip: in-set после добавления AS41718 (player.mediavitrina.ru) | w1zardz data/services/50-media.json; апекс отдаёт адреса 10.0.0.0/8
 domain:vitrina.tv  # Витрина ТВ | ip: domain-only DDoS-Guard AS57724 (on=no) | vitrina.tv -> 95.129.236.190 AS57724 (RIPEstat 2026-12-04); на сайте ООО «Витрина ТВ», плеер player.mediavitrina.ru
+# Хосты из APK приложений (RuStore), added 2026-12-04
+domain:gid.ru  # Газпром ID (ООО «Оператор Газпром ИД») | ip: частично: апекс и auth in-set AS43298, mkevents.auth Selectel | APK PREMIER 2.137.0, Золотое Яблоко 6.22.0 (RuStore, 2026-12-04)
+domain:uxfeedback.ru  # UX Feedback, SDK опросов | ip: частично: апекс in-set AS13238, public-api Selectel | APK Циан 2.456.0, Авито 238.5 (RuStore, 2026-12-04)
+domain:inappstory.ru  # InAppStory, SDK сторис | ip: domain-only Яндекс Облако AS200350 | APK ЛЕНТА 6.104.0, Циан 2.456.0 (RuStore, 2026-12-04)
+domain:mindbox.ru  # Mindbox, SDK маркетинга | ip: частично: апекс in-set AS51115 (Qrator), api Яндекс Облако | APK Золотое Яблоко 6.22.0, Купер 18.0.68 (RuStore, 2026-12-04)
+domain:s7.ru  # S7 Airlines | ip: in-set AS201706 (Servicepipe) | APK Т-Банк 8.8.1 (RuStore, 2026-12-04); NS ns1.s7.ru
+domain:kaspersky-labs.com  # Лаборатория Касперского, KSN | ip: in-set AS200107 (dc1.ksn) | whois: АО «Лаборатория Касперского»; v2fly kaspersky
+domain:bi.zone  # BI.ZONE | ip: in-set AS207104 | w1zardz 110-cloud.json
+domain:dadata.ru  # DaData (ООО «Дейта Кью»), определение адреса по IP | ip: in-set AS51115 (Qrator) | v2fly, категория геолокации по IP; APK Газпромбанк 6.6.2, МТС Деньги 3.60.0 (RuStore, 2026-12-04)
+domain:litres.ru  # Литрес | ip: in-set после добавления AS61306
+domain:tutu.ru  # Туту | ip: in-set AS51115 (Qrator) | MX mx-500.tutu.ru
+domain:gismeteo.ru  # Гисметео (ООО «НПЦ «Мэп Мейкер», по соглашению на сайте) | ip: domain-only Fornex AS48018 (хостинг)

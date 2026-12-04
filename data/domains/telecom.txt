@@ -17,3 +17,5 @@ domain:sbermobile.ru  # СберМобайл, оператор | ip: in-set AS20
 # МТС, МегаФон, added 2026-12-04
 domain:mymts.ru  # МТС, приложение «Мой МТС» | ip: in-set AS51115 (Qrator) | v2fly mts-ru
 domain:yota.ru  # Yota (МегаФон), ЛК | ip: частично: 1 из 2 адресов в наборе (AS31213) | v2fly megafon; unrkn
+# Хосты из APK приложений (RuStore), added 2026-12-04
+domain:dom.ru  # Дом.ру (ЭР-Телеком) | ip: in-set AS201706 (Servicepipe) | NS и MX ertelecom.ru; APK СберБанк Онлайн 17.15.0 (RuStore, 2026-12-04)
