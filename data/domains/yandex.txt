@@ -30,3 +30,16 @@ domain:static-storage.net  # Яндекс | ip: in-set AS13238 | v2fly yandex
 domain:clstorage.net  # Кинопоиск, хранилище | ip: in-set AS13238 | v2fly yandex (kinopoisk-ru.clstorage.net)
 # Хосты из APK приложений (RuStore), added 2026-12-04
 domain:yandex-net.ru  # Яндекс | ip: in-set AS13238 (proxy.mob.maps) | NS ns3/ns4.yandex.ru; APK 31 приложения (RuStore, 2026-12-04)
+# Хосты из трафика приложения Яндекс Go 5.98.6 (RuStore) на эмуляторе Android до входа, 2026-12-04
+domain:cabconnect.org  # Яндекс Go | ip: AS210673 Yango Technology (RS), только домен | mob-manager-aws.mob.taxi.cabconnect.org, mobile-metrica.cabconnect.org
+domain:driveawaytaxi.org  # Яндекс Go | ip: AS210673 Yango Technology (RS), только домен | mob-manager-aws.mob.taxi.driveawaytaxi.org, maps-core.driveawaytaxi.org
+domain:rostaxi.org  # Яндекс Go | ip: AS210673 Yango Technology (RS), только домен | NS ns1/ns2.yandex.net; mob-manager-aws.mob.taxi.rostaxi.org
+domain:taxiaid.org  # Яндекс Go | ip: AS210673, AWS, только домен | mob-manager-aws.mob.taxi.taxiaid.org, ads.taxiaid.org
+domain:taxitax.org  # Яндекс Go | ip: AS210673 Yango Technology (RS), только домен | mob-manager-aws.mob.taxi.taxitax.org
+domain:yango.tech  # Яндекс Go | ip: AWS, только домен | proxy.mob.maps.yango.tech
+full:api.diehard.yango.com  # Яндекс Go, платежи | ip: AWS, только домен | api.diehard.yango.com
+domain:yandexcom.net  # Яндекс Go | ip: AWS, только домен | api.browser.yandexcom.net, taxi-promotions.s3.yandexcom.net
+domain:yandexgo.com  # Яндекс Go | ip: AWS, только домен | NS ns3/ns4.yandex.ru
+domain:network-lc.ru  # Яндекс | ip: только домен | NS ns3/ns4.yandex.ru; в трафике приложений Яндекс и Яндекс Go
+full:passport.yandex.kz  # Яндекс ID | ip: AS207304 Яндекс (KZ), только домен | в трафике Яндекс Go
+full:mobileproxy.passport.yandex.kz  # Яндекс ID | ip: AS207304 Яндекс (KZ), только домен | в трафике Яндекс Go

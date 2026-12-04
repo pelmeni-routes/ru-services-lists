@@ -70,3 +70,4 @@ domain:attachmail.ru  # Mail.ru, вложения | ip: in-set AS47764 | v2fly m
 domain:apiok.ru  # OK, API | ip: in-set AS47764 | v2fly mailru-group
 domain:odkl.ru  # OK | ip: in-set AS47764 | v2fly mailru-group
 domain:ok.me  # OK | ip: in-set AS47764 | v2fly mailru-group
+domain:studilka.ru  # VK, удалённая конфигурация | ip: только домен | NS ns2/ns3.vkontakte.ru; remote-mobile-config.studilka.ru в трафике приложения VK (RuStore) на эмуляторе Android, 2026-12-04
