@@ -87,7 +87,7 @@ AS216062	VTB Bank PJSC	ВТБ, Почта Банк, РНКБ	bank	yes		RIPE DB o
 AS51418	VTB Bank PJSC	ВТБ, Почта Банк, Krayinvestbank	bank	yes		RIPE DB org ORG-GA18-RIPE; vtb.ru, pochtabank.ru -> AS24823	2026-11-24
 AS15632	JSC "Alfa-Bank"	Альфа-Банк, alfabank.ru, web.alfabank.ru	bank	yes		RIPE DB org ORG-AMR1-RIPE; alfabank.ru -> AS15632	2026-11-24
 AS35013	JSC "Alfa-Bank"	Альфа-Банк	bank	yes		RIPE DB org ORG-AMR1-RIPE; alfabank.ru -> AS15632	2026-11-24
-AS59840	JSC "Alfa-Bank"	Альфа-Банк, Baltbank	bank	yes		RIPE DB org ORG-AMR1-RIPE; alfabank.ru -> AS15632	2026-11-24
+AS59840	JSC "Alfa-Bank"	Альфа-Банк, Baltbank	bank	no	AS ничего не анонсирует с ноября	RIPE DB org ORG-AMR1-RIPE; alfabank.ru -> AS15632; RIPEstat: единственный префикс снят, last_seen 2026-11-10, 0 из 324 точек RIS	2026-12-13
 AS208811	JSC "ALFA-BANK"	Альфа-Банк, площадка Алтуфьево	bank	yes		RIPE DB org ORG-AB250-RIPE; searchcomplete Alfa	2026-11-24
 AS35022	Gazprombank JSC	Газпромбанк (сайт за Kaspersky DDoS, AS209030)	bank	yes		RIPE DB org searchcomplete Gazprombank	2026-11-24
 AS51536	Gazprombank JSC	Газпромбанк (сайт за Kaspersky DDoS, AS209030), Красноярск	bank	yes		RIPE DB org searchcomplete Gazprombank	2026-11-24
@@ -172,7 +172,7 @@ AS57306	Rambler Internet Holding LLC	Рамблер, WebPrime	app	yes		RIPE DB o
 AS201706	SERVICEPIPE LLC	Servicepipe: nspk.ru, sbp, otpbank.ru, lamoda.ru, magnit.ru, 5ka.ru, perekrestok.ru, samokat.ru, kuper.ru, megamarket.ru, okko.tv, rutube.ru, zvuk.com	shield	yes		ORG-SL617-RIPE; 5ka.ru -> AS201706	2026-11-24
 AS51115	HLL LLC (Qrator)	Qrator: sovcombank.ru, open.ru, homebank.ru, mts.ru, lk.mts.ru, kion.ru, t-j.ru, rutube.ru, citilink.ru, dns-shop.ru	shield	yes		ORG-LA267-RIPE; sovcombank.ru -> AS51115	2026-11-24
 AS197068	HLL LLC (Qrator)	Qrator, CURATOR	shield	yes		ORG-LA267-RIPE	2026-11-24
-AS219306	HLL LLC (Qrator)	Qrator, CURATOR-CDN	shield	yes		ORG-LA267-RIPE	2026-11-24
+AS219306	HLL LLC (Qrator)	Qrator, CURATOR-CDN	shield	no	AS ничего не анонсирует с ноября	ORG-LA267-RIPE; RIPEstat: префиксы сняты, last_seen 2026-11-15, 0 из 324 точек RIS	2026-12-13
 AS43298	Storm Networks LLC	StormWall: cloud.ru, uralsib.ru, rsb.ru, mvideo.ru, eldorado.ru	shield	yes		ORG-LSN4-RIPE; uralsib.ru -> AS43298	2026-11-24
 AS209030	AO Kaspersky Lab	Kaspersky DDoS Protection: gazprombank.ru, emias.info, kaspersky.ru	shield	yes		ORG-KL28-RIPE; gazprombank.ru -> AS209030	2026-11-24
 AS207104	BiZone LLC	BiZone: mtsbank.ru	shield	yes		ORG-IZL1-RIPE; mtsbank.ru -> AS207104	2026-11-24
