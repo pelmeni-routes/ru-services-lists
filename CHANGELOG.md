@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+## 2026-12-20T18:38Z
+
+fetched 2026-12-11T02:20Z
+
+ipv4 +0 -1, ipv6 +0 -0, domains +0 -0, checkers +0 -0
+
+### ipv4
+
+```diff
+-177.29.253.0/24
+```
+
 ## 2026-12-11T02:21Z
 
 fetched 2026-12-11T02:20Z
