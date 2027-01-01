@@ -1,0 +1,96 @@
+{
+ "fetched": "2027-01-01T02:20Z",
+ "counts": {
+  "ipv4": 393,
+  "ipv6": 102,
+  "domains": 306,
+  "checkers": 33,
+  "checkers-direct-only": 3
+ },
+ "files": {
+  "checkers-direct-only.txt": {
+   "sha256": "751da32b2f7661358e2c01d8c01788f83410bd7426a9c512b796a6c3c91f19de",
+   "size": 63
+  },
+  "checkers.txt": {
+   "sha256": "c71acc995675ac16a73b51ae332b74a230fab9ab6e58c4b1b89f65b7d0f6ad16",
+   "size": 715
+  },
+  "domains.txt": {
+   "sha256": "5d7735ddb0b565ec6e2ddb5dc396d89c037a087874ea0e632b727cae59413c99",
+   "size": 5649
+  },
+  "geoip.dat": {
+   "sha256": "46e26b5e6b4a1404322a1faade5840535e95df0b4a58120c902d1ba1f53d72fa",
+   "size": 6190
+  },
+  "geosite.dat": {
+   "sha256": "00f58210b28dcefe4d5d74b36e28f6898821cc0699fd56e7b014c728f317871c",
+   "size": 5760
+  },
+  "happ-direct.json": {
+   "sha256": "c7ee617691fafce64fbb44e8df68e2870abe7775627fc6ecdbceabfdf9cf5c28",
+   "size": 18689
+  },
+  "ipv4.txt": {
+   "sha256": "d75bdb69ea764f84ff3a215438442dd162bd69bf098996b7ff8475d025e312f2",
+   "size": 6207
+  },
+  "ipv6.txt": {
+   "sha256": "b05ba9d68af7410085f8d2b0e787d83701365532a3bf9add5191fa3188c507ad",
+   "size": 1906
+  },
+  "ru-checkers.mrs": {
+   "sha256": "cbc6d7dd0f0eee8aeca562d152fb599ab6d24d97e5a702f5897e86cc4f4afd5a",
+   "size": 416
+  },
+  "ru-checkers.srs": {
+   "sha256": "c2cab7ce1834cea5be87fa8b75f60c5741dbb4e1745abe004566b7565dfa3d68",
+   "size": 388
+  },
+  "ru-checkers.yaml": {
+   "sha256": "180767ea616f0f52f783f31cda3415550af48f8339a7d5c4cc2a9e6de3e530dd",
+   "size": 757
+  },
+  "ru-services-domains.mrs": {
+   "sha256": "98c6d103972465d524fa940f9b295351d6fece58868b034d65b66b91666cec79",
+   "size": 2357
+  },
+  "ru-services-domains.srs": {
+   "sha256": "eadbc27c2f52131e18cf6af60e0071f749df74420c2afa0bb9540e252c610448",
+   "size": 2042
+  },
+  "ru-services-domains.yaml": {
+   "sha256": "7c1492a93db3c135d98790470384559a47590e1581d5f5cf8bfbc23c89044289",
+   "size": 5964
+  },
+  "ru-services-ip.mrs": {
+   "sha256": "7980c23358722d8c2e6a1602c1bcf69124b2ea7c0a77b4d84815b9a13d4c4b42",
+   "size": 2909
+  },
+  "ru-services-ip.srs": {
+   "sha256": "e58591ac9faeb10f81c40fecac9fd2ddf6ffac03f5391f468a3b2cbd59b252a1",
+   "size": 2813
+  },
+  "ru-services-ip.yaml": {
+   "sha256": "11156f4176c49303f25e0279756c7b09fecd9ea7eaf68e30ad9ccd3a904055ad",
+   "size": 11092
+  },
+  "ru-services.ipset": {
+   "sha256": "e0a04dfd745d692443b4e771728efecdacc23bcd9200914ed78363cdaba1a26b",
+   "size": 19946
+  },
+  "ru-services.json": {
+   "sha256": "289b9ae38eea9b875dfcf9d93ffa541962af2fa91e6d8b79bc86bb68af85d80c",
+   "size": 18854
+  },
+  "ru-services.nft": {
+   "sha256": "9cb5b78701b7f3efe486c90b69d2120cedc40487f534eddec7117fe5fb778b31",
+   "size": 9373
+  },
+  "ru-services.rsc": {
+   "sha256": "958914afbd4f93159d00354149dbc55604cf70f6fc11378c551dba273a1b1f3a",
+   "size": 22584
+  }
+ }
+}
